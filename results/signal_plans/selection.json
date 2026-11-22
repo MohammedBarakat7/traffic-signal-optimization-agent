@@ -1,0 +1,70 @@
+{
+ "single": {
+  "method": "llama_pure",
+  "excluded_for_slowest_origin": [],
+  "validation_scores": {
+   "numeric": 48.67,
+   "rule": 45.65,
+   "hybrid": 42.33,
+   "llama": 41.14,
+   "llama_pure": 36.16,
+   "default": 57.73,
+   "webster": 71.47
+  },
+  "validation_slowest_origin": {
+   "numeric": 66.24,
+   "rule": 55.16,
+   "hybrid": 55.26,
+   "llama": 64.13,
+   "llama_pure": 42.45,
+   "default": 86.8,
+   "webster": 170.95
+  }
+ },
+ "corridor": {
+  "method": "rule",
+  "excluded_for_slowest_origin": [],
+  "validation_scores": {
+   "numeric": 68.09,
+   "rule": 56.81,
+   "hybrid": 56.81,
+   "llama": 66.65,
+   "llama_pure": 65.69,
+   "default": 98.86,
+   "webster": 83.6
+  },
+  "validation_slowest_origin": {
+   "numeric": 85.17,
+   "rule": 75.48,
+   "hybrid": 75.48,
+   "llama": 87.6,
+   "llama_pure": 77.06,
+   "default": 151.75,
+   "webster": 125.94
+  }
+ },
+ "grid": {
+  "method": "rule",
+  "excluded_for_slowest_origin": [
+   "llama"
+  ],
+  "validation_scores": {
+   "numeric": 69.57,
+   "rule": 63.74,
+   "hybrid": 64.19,
+   "llama": 61.04,
+   "llama_pure": 68.07,
+   "default": 74.04,
+   "webster": 92.55
+  },
+  "validation_slowest_origin": {
+   "numeric": 84.51,
+   "rule": 82.03,
+   "hybrid": 84.36,
+   "llama": 87.08,
+   "llama_pure": 84.31,
+   "default": 81.06,
+   "webster": 116.54
+  }
+ }
+}

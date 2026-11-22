@@ -1,0 +1,216 @@
+{
+ "Traffic spike": {
+  "seeds": [
+   9001,
+   9002,
+   9003,
+   9004,
+   9005,
+   9006
+  ],
+  "stats": {
+   "mean_a": 64.01885558781778,
+   "mean_b": 62.316373978120794,
+   "diff": -1.7024816096969886,
+   "pct": -2.6593440230458536,
+   "ci95": [
+    -9.442085437123277,
+    11.152831443981293
+   ],
+   "p_wilcoxon": 0.4375,
+   "b_better_seeds": 5,
+   "n": 6
+  },
+  "slowest_origin_static": 81.25950984282849,
+  "slowest_origin_live": 93.59307429089046,
+  "moves": [
+   [
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=0,take_from=1,3s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=0,take_from=1,5s)"
+   ],
+   [
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=0,take_from=1,5s)"
+   ],
+   [
+    "shift_green(A,give_to=0,take_from=1,3s)",
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=0,take_from=1,3s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)"
+   ],
+   [
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=2,take_from=1,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=0,take_from=2,5s)",
+    "shift_green(A,give_to=0,take_from=1,5s)"
+   ],
+   [
+    "shift_green(A,give_to=0,take_from=1,3s)",
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)"
+   ],
+   [
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(D,give_to=2,take_from=0,5s)",
+    "shift_green(D,give_to=0,take_from=2,5s)"
+   ]
+  ],
+  "final_greens": []
+ },
+ "Lane blockage": {
+  "seeds": [
+   9001,
+   9002,
+   9003,
+   9004,
+   9005,
+   9006
+  ],
+  "stats": {
+   "mean_a": 69.53973710408998,
+   "mean_b": 73.39061215576507,
+   "diff": 3.8508750516750907,
+   "pct": 5.537661216508397,
+   "ci95": [
+    -14.192945918853829,
+    37.18836811602903
+   ],
+   "p_wilcoxon": 0.4375,
+   "b_better_seeds": 5,
+   "n": 6
+  },
+  "slowest_origin_static": 96.72606858238059,
+  "slowest_origin_live": 119.57894100019583,
+  "moves": [
+   [
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=0,take_from=1,3s)"
+   ],
+   [
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=1,take_from=0,3s)",
+    "shift_green(A,give_to=2,take_from=1,5s)",
+    "shift_green(A,give_to=0,take_from=2,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=0,take_from=1,5s)"
+   ],
+   [
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=0,take_from=1,5s)"
+   ],
+   [
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=0,take_from=1,3s)",
+    "shift_green(A,give_to=1,take_from=0,3s)",
+    "shift_green(A,give_to=0,take_from=1,5s)"
+   ],
+   [
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=0,take_from=1,3s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=2,take_from=1,5s)",
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=0,take_from=2,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=0,take_from=1,5s)"
+   ],
+   [
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)"
+   ]
+  ],
+  "final_greens": []
+ },
+ "Normal traffic": {
+  "seeds": [
+   9001,
+   9002,
+   9003,
+   9004,
+   9005,
+   9006
+  ],
+  "stats": {
+   "mean_a": 56.252466351652856,
+   "mean_b": 55.27585794460047,
+   "diff": -0.9766084070524054,
+   "pct": -1.7361166014433957,
+   "ci95": [
+    -2.74220327226625,
+    1.824036655975026
+   ],
+   "p_wilcoxon": 0.4375,
+   "b_better_seeds": 5,
+   "n": 6
+  },
+  "slowest_origin_static": 75.80549788952457,
+  "slowest_origin_live": 75.50755000227394,
+  "moves": [
+   [
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=0,take_from=1,3s)"
+   ],
+   [
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)"
+   ],
+   [
+    "shift_green(A,give_to=0,take_from=1,3s)",
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=1,take_from=0,3s)",
+    "shift_green(A,give_to=2,take_from=0,5s)",
+    "shift_green(A,give_to=0,take_from=2,5s)",
+    "shift_green(A,give_to=0,take_from=1,5s)"
+   ],
+   [
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=2,take_from=1,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=0,take_from=2,5s)",
+    "shift_green(A,give_to=1,take_from=0,5s)"
+   ],
+   [
+    "shift_green(A,give_to=0,take_from=1,3s)",
+    "shift_green(A,give_to=0,take_from=1,5s)"
+   ],
+   [
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=0,take_from=1,5s)",
+    "shift_green(D,give_to=2,take_from=0,5s)",
+    "shift_green(D,give_to=0,take_from=2,5s)",
+    "shift_green(D,give_to=1,take_from=0,5s)",
+    "shift_green(A,give_to=1,take_from=0,3s)",
+    "shift_green(D,give_to=0,take_from=1,5s)",
+    "shift_green(A,give_to=0,take_from=1,3s)"
+   ]
+  ],
+  "final_greens": []
+ }
+}

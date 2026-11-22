@@ -1,0 +1,17 @@
+[
+ {
+  "worst_origin_weight": 0.0,
+  "validation_delay": 53.67,
+  "validation_worst_origin": 91.51
+ },
+ {
+  "worst_origin_weight": 0.25,
+  "validation_delay": 59.36,
+  "validation_worst_origin": 93.29
+ },
+ {
+  "worst_origin_weight": 0.5,
+  "validation_delay": 63.54,
+  "validation_worst_origin": 86.85
+ }
+]

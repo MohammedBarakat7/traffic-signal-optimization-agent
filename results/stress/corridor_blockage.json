@@ -1,0 +1,476 @@
+{
+ "seeds": [
+  9001,
+  9002,
+  9003,
+  9004,
+  9005,
+  9006,
+  9007,
+  9008,
+  9009,
+  9010
+ ],
+ "plans": {
+  "default": {
+   "metrics": {
+    "mean_delay": 103.27477332985427,
+    "p95_delay": 281.9920999999998,
+    "mean_wait": 74.25856595469781,
+    "mean_travel": 189.71049891404013,
+    "mean_queue": 54.745444444444445,
+    "max_queue": 213.7,
+    "throughput": 3312.8,
+    "co2_kg": 1223.401083561,
+    "idle_co2_kg": 375.49638115989086,
+    "fuel_kg": 396.61326276100004,
+    "worst_origin_delay": 182.76158370660804,
+    "spillback_pct": 0.0,
+    "teleports": 0.0,
+    "unfinished": 0.0,
+    "insertion_backlog": 0.0
+   },
+   "per_seed_delay": [
+    102.07881074554784,
+    110.71993302891933,
+    104.46824615384615,
+    104.58282569360676,
+    106.07058235294117,
+    97.27359226190477,
+    113.06483674092158,
+    101.70069423929098,
+    100.5170394736842,
+    92.27117260787992
+   ],
+   "score": 103.27477332985427,
+   "seeds": [
+    9001,
+    9002,
+    9003,
+    9004,
+    9005,
+    9006,
+    9007,
+    9008,
+    9009,
+    9010
+   ]
+  },
+  "webster": {
+   "metrics": {
+    "mean_delay": 85.57735873798556,
+    "p95_delay": 164.88729999999993,
+    "mean_wait": 65.33569249186819,
+    "mean_travel": 172.01649115489826,
+    "mean_queue": 47.56611111111111,
+    "max_queue": 155.7,
+    "throughput": 3312.8,
+    "co2_kg": 1106.685280574,
+    "idle_co2_kg": 329.24027265687863,
+    "fuel_kg": 358.775468494,
+    "worst_origin_delay": 130.4948828497837,
+    "spillback_pct": 0.0016666666666666666,
+    "teleports": 0.0,
+    "unfinished": 0.0,
+    "insertion_backlog": 0.0
+   },
+   "per_seed_delay": [
+    89.53095079987926,
+    86.74737595129376,
+    89.67927384615385,
+    84.62494270205067,
+    85.79829411764706,
+    89.37093452380951,
+    88.94183704607873,
+    83.61358050221565,
+    79.46568181818182,
+    78.00071607254533
+   ],
+   "score": 85.5781920713189,
+   "seeds": [
+    9001,
+    9002,
+    9003,
+    9004,
+    9005,
+    9006,
+    9007,
+    9008,
+    9009,
+    9010
+   ]
+  },
+  "actuated": {
+   "metrics": {
+    "mean_delay": 55.837855083494716,
+    "p95_delay": 124.064,
+    "mean_wait": 33.35742465336774,
+    "mean_travel": 142.27609839588305,
+    "mean_queue": 24.09722222222222,
+    "max_queue": 92.6,
+    "throughput": 3312.8,
+    "co2_kg": 985.441320227,
+    "idle_co2_kg": 165.88069731908894,
+    "fuel_kg": 319.46824187100003,
+    "worst_origin_delay": 76.18051760944907,
+    "spillback_pct": 0.0,
+    "teleports": 0.0,
+    "unfinished": 0.0,
+    "insertion_backlog": 0.0
+   },
+   "per_seed_delay": [
+    54.051476003622085,
+    57.13016133942162,
+    55.53374153846154,
+    55.926568154402894,
+    57.77511470588236,
+    54.73480357142857,
+    59.09066219102837,
+    54.505332348596745,
+    54.467535885167464,
+    55.16315509693559
+   ],
+   "score": 55.837855083494716,
+   "seeds": [
+    9001,
+    9002,
+    9003,
+    9004,
+    9005,
+    9006,
+    9007,
+    9008,
+    9009,
+    9010
+   ]
+  },
+  "final": {
+   "metrics": {
+    "mean_delay": 67.43504418826004,
+    "p95_delay": 162.06824999999995,
+    "mean_wait": 40.97409839535137,
+    "mean_travel": 153.87251967497787,
+    "mean_queue": 29.818888888888885,
+    "max_queue": 116.6,
+    "throughput": 3312.8,
+    "co2_kg": 1047.6660888729998,
+    "idle_co2_kg": 205.40784550652293,
+    "fuel_kg": 339.64093361500005,
+    "worst_origin_delay": 91.10615708818187,
+    "spillback_pct": 0.0,
+    "teleports": 0.0,
+    "unfinished": 0.0,
+    "insertion_backlog": 0.0
+   },
+   "per_seed_delay": [
+    63.96223060670087,
+    75.75102283105022,
+    70.07169846153846,
+    74.14122436670688,
+    70.43980588235294,
+    62.872440476190484,
+    71.11887091852304,
+    63.24488921713442,
+    63.82203648325359,
+    58.926222639149465
+   ],
+   "score": 67.43504418826004,
+   "seeds": [
+    9001,
+    9002,
+    9003,
+    9004,
+    9005,
+    9006,
+    9007,
+    9008,
+    9009,
+    9010
+   ]
+  },
+  "final+online_rule": {
+   "metrics": {
+    "mean_delay": 66.83929241441534,
+    "p95_delay": 159.91739999999993,
+    "mean_wait": 40.52551922956393,
+    "mean_travel": 153.2770339009046,
+    "mean_queue": 29.482222222222227,
+    "max_queue": 115.5,
+    "throughput": 3312.8,
+    "co2_kg": 1044.197130706,
+    "idle_co2_kg": 203.13616110666544,
+    "fuel_kg": 338.51632887600005,
+    "worst_origin_delay": 90.64552331231657,
+    "spillback_pct": 0.0,
+    "teleports": 0.0,
+    "unfinished": 0.0,
+    "insertion_backlog": 0.0
+   },
+   "per_seed_delay": [
+    63.96223060670087,
+    75.75102283105022,
+    70.07169846153846,
+    74.14122436670688,
+    70.43980588235294,
+    59.66253869047619,
+    71.11887091852304,
+    60.49727326440178,
+    63.82203648325359,
+    58.926222639149465
+   ],
+   "score": 66.83929241441534,
+   "seeds": [
+    9001,
+    9002,
+    9003,
+    9004,
+    9005,
+    9006,
+    9007,
+    9008,
+    9009,
+    9010
+   ],
+   "decisions": [
+    {
+     "t": 300,
+     "source": "rule",
+     "diagnosis": "",
+     "actions": [],
+     "errors": []
+    },
+    {
+     "t": 600,
+     "source": "rule",
+     "diagnosis": "",
+     "actions": [],
+     "errors": []
+    },
+    {
+     "t": 900,
+     "source": "rule",
+     "diagnosis": "",
+     "actions": [],
+     "errors": []
+    },
+    {
+     "t": 1200,
+     "source": "rule",
+     "diagnosis": "",
+     "actions": [],
+     "errors": []
+    },
+    {
+     "t": 1500,
+     "source": "rule",
+     "diagnosis": "",
+     "actions": [],
+     "errors": []
+    },
+    {
+     "t": 1800,
+     "source": "rule",
+     "diagnosis": "",
+     "actions": [],
+     "errors": []
+    },
+    {
+     "t": 2100,
+     "source": "rule",
+     "diagnosis": "",
+     "actions": [],
+     "errors": []
+    },
+    {
+     "t": 2400,
+     "source": "rule",
+     "diagnosis": "",
+     "actions": [],
+     "errors": []
+    },
+    {
+     "t": 2700,
+     "source": "rule",
+     "diagnosis": "",
+     "actions": [],
+     "errors": []
+    },
+    {
+     "t": 3000,
+     "source": "rule",
+     "diagnosis": "",
+     "actions": [],
+     "errors": []
+    },
+    {
+     "t": 3300,
+     "source": "rule",
+     "diagnosis": "",
+     "actions": [],
+     "errors": []
+    },
+    {
+     "t": 3600,
+     "source": "rule",
+     "diagnosis": "",
+     "actions": [],
+     "errors": []
+    }
+   ]
+  },
+  "final+online_llama": {
+   "metrics": {
+    "mean_delay": 57.22925571192706,
+    "p95_delay": 122.85833333333333,
+    "mean_wait": 34.22925245745918,
+    "mean_travel": 144.1375566457557,
+    "mean_queue": 24.606296296296296,
+    "max_queue": 88.33333333333333,
+    "throughput": 3282.6666666666665,
+    "co2_kg": 986.5903096933334,
+    "idle_co2_kg": 170.1119750923143,
+    "fuel_kg": 319.8407475066667,
+    "worst_origin_delay": 75.02559520271814,
+    "spillback_pct": 0.0,
+    "teleports": 0.0,
+    "unfinished": 0.0,
+    "insertion_backlog": 0.0
+   },
+   "per_seed_delay": [
+    55.565891940839116,
+    62.62158904109589,
+    53.500286153846154
+   ],
+   "score": 57.22925571192706,
+   "seeds": [
+    9001,
+    9002,
+    9003
+   ],
+   "decisions": [
+    {
+     "t": 300,
+     "source": "llama",
+     "diagnosis": "A stage 0 has residual 0; stage 1 has spare 11.",
+     "actions": [
+      "shift_green(A,give_to=0,take_from=1,5s)"
+     ],
+     "errors": []
+    },
+    {
+     "t": 600,
+     "source": "llama",
+     "diagnosis": "Signals 3 and 2 need green; signal 1 has spare 6.",
+     "actions": [
+      "shift_green(A,give_to=0,take_from=1,5s)"
+     ],
+     "errors": [
+      "C stage 1 has 21s and a safety minimum of 21s, so at most 0s can move"
+     ]
+    },
+    {
+     "t": 900,
+     "source": "llama",
+     "diagnosis": "Signals 3 and B-2 have spare; stage 0 has residual 0.",
+     "actions": [],
+     "errors": [
+      "A stage 1 has 6s and a safety minimum of 5s, so at most 1s can move",
+      "B stage 1 has 21s and a safety minimum of 21s, so at most 0s can move"
+     ]
+    },
+    {
+     "t": 1200,
+     "source": "llama",
+     "diagnosis": "Signals A and B need adjustments.",
+     "actions": [],
+     "errors": [
+      "A stage 1 has 6s and a safety minimum of 5s, so at most 1s can move",
+      "B stage 1 has 21s and a safety minimum of 21s, so at most 0s can move"
+     ]
+    },
+    {
+     "t": 1500,
+     "source": "llama",
+     "diagnosis": "Signals A and D need adjustments; A stage 0 has residual 0.8; D stage 2 has spare 0.",
+     "actions": [],
+     "errors": [
+      "A stage 1 has 6s and a safety minimum of 5s, so at most 1s can move",
+      "D stage 1 has 6s and a safety minimum of 5s, so at most 1s can move"
+     ]
+    },
+    {
+     "t": 1800,
+     "source": "llama",
+     "diagnosis": "A stage 0 has residual 1.0; D stage 0 has spare 30.",
+     "actions": [],
+     "errors": [
+      "A stage 2 has 21s and a safety minimum of 21s, so at most 0s can move",
+      "give_to and take_from must differ"
+     ]
+    },
+    {
+     "t": 2100,
+     "source": "llama",
+     "diagnosis": "Signals A and D need green; stage 0 has residual 2.7; stage 2 has spare 30.",
+     "actions": [],
+     "errors": [
+      "A stage 2 has 21s and a safety minimum of 21s, so at most 0s can move",
+      "D stage 2 has 21s and a safety minimum of 21s, so at most 0s can move"
+     ]
+    },
+    {
+     "t": 2400,
+     "source": "llama",
+     "diagnosis": "Signals A and C need green; A stage 0 has residual 3.2; C stage 1 has spare 40.",
+     "actions": [],
+     "errors": [
+      "A stage 2 has 21s and a safety minimum of 21s, so at most 0s can move",
+      "C stage 2 has 5s and a safety minimum of 5s, so at most 0s can move"
+     ]
+    },
+    {
+     "t": 2700,
+     "source": "llama",
+     "diagnosis": "D stage 0 has residual 1.3; stage 2 has spare 30.",
+     "actions": [
+      "shift_green(A,give_to=1,take_from=0,5s)"
+     ],
+     "errors": [
+      "D stage 2 has 21s and a safety minimum of 21s, so at most 0s can move"
+     ]
+    },
+    {
+     "t": 3000,
+     "source": "llama",
+     "diagnosis": "Signals A and B need adjustments; A's stage 0 has residual 0; stage 2 has spare 25.",
+     "actions": [],
+     "errors": [
+      "A stage 2 has 21s and a safety minimum of 21s, so at most 0s can move",
+      "B stage 1 has 21s and a safety minimum of 21s, so at most 0s can move"
+     ]
+    },
+    {
+     "t": 3300,
+     "source": "llama",
+     "diagnosis": "Signals A and D need adjustments; A stage 0 has residual 0; D stage 2 has spare 0.",
+     "actions": [
+      "shift_green(A,give_to=0,take_from=1,3s)"
+     ],
+     "errors": [
+      "D stage 1 has 6s and a safety minimum of 5s, so at most 1s can move"
+     ]
+    },
+    {
+     "t": 3600,
+     "source": "llama",
+     "diagnosis": "Signals 3 and B need green; stage 0 has spare 28.",
+     "actions": [],
+     "errors": [
+      "beyond the 10s bound: shift_green(A,give_to=0,take_from=1,3s)",
+      "B stage 1 has 21s and a safety minimum of 21s, so at most 0s can move"
+     ]
+    }
+   ]
+  }
+ }
+}

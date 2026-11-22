@@ -1,0 +1,12 @@
+{
+ "from_default": {
+  "mean_delay": 52.06464551872913,
+  "worst_origin_delay": 90.55130864582206,
+  "cycle": 75
+ },
+ "selected": {
+  "mean_delay": 56.260364304438006,
+  "worst_origin_delay": 75.5979355071339,
+  "cycle": 90
+ }
+}

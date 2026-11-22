@@ -1,0 +1,56 @@
+{
+ "single": [
+  {
+   "seed": 1,
+   "train_score": 43.0,
+   "holdout_delay": 41.60610092486851,
+   "holdout_slowest_origin": 61.139296180231746,
+   "accepted": 4,
+   "no_action": 4
+  },
+  {
+   "seed": 2,
+   "train_score": 44.14,
+   "holdout_delay": 42.46251326168964,
+   "holdout_slowest_origin": 56.467216083615426,
+   "accepted": 5,
+   "no_action": 6
+  }
+ ],
+ "corridor": [
+  {
+   "seed": 1,
+   "train_score": 77.48,
+   "holdout_delay": 75.26010838529957,
+   "holdout_slowest_origin": 104.44816618432367,
+   "accepted": 2,
+   "no_action": 11
+  },
+  {
+   "seed": 2,
+   "train_score": 71.86,
+   "holdout_delay": 69.9760132195682,
+   "holdout_slowest_origin": 88.54550954728433,
+   "accepted": 2,
+   "no_action": 9
+  }
+ ],
+ "grid": [
+  {
+   "seed": 1,
+   "train_score": 68.45,
+   "holdout_delay": 68.5524785258792,
+   "holdout_slowest_origin": 86.27631198112131,
+   "accepted": 5,
+   "no_action": 16
+  },
+  {
+   "seed": 2,
+   "train_score": 68.45,
+   "holdout_delay": 68.5524785258792,
+   "holdout_slowest_origin": 86.27631198112131,
+   "accepted": 5,
+   "no_action": 12
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "single_random-search",
+  "tls": {
+    "C": {
+      "id": "C",
+      "stages": [
+        {
+          "state": "rrrGGGgrrrGGGg",
+          "green": 32
+        },
+        {
+          "state": "rrrrrrGrrrrrrG",
+          "green": 5
+        },
+        {
+          "state": "GGgrrrrGGgrrrr",
+          "green": 28
+        },
+        {
+          "state": "rrGrrrrrrGrrrr",
+          "green": 5
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    }
+  },
+  "actuated": false
+}

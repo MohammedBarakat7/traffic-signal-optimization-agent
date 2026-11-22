@@ -1,0 +1,5 @@
+{
+ "facts": "Network: 3\u00d73 grid. Average delay fell from 74.3 to 64.1 seconds per vehicle, a change of -13.7 percent. Vehicles queued at signals averaged 53.6 before and 42.2 after. Total CO2 went from 1616 to 1560 kg, a change of -3.5 percent. CO2 from idling went from 370 to 291 kg. The slowest origin's delay went from 82.1 to 81.8 seconds. For comparison, sensor-based actuated signals had 52.4 seconds of delay. The new plan's delay is 22.2 percent higher than actuated signals.",
+ "text": "Here is a plain-language summary of the traffic engineering results:\n\nThe new traffic plan improved traffic flow in a 3x3 grid network. Vehicles experienced shorter delays, from an average of 74.3 seconds to 64.1 seconds, a 13.7% reduction. The number of vehicles queuing at signals decreased from 53.6 to 42.2. The plan also reduced CO2 emissions, with a total decrease of 3.5% and a significant reduction in idling emissions from 370 to 291 kg.",
+ "source": "llama3, numbers verified"
+}

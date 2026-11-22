@@ -1,0 +1,5 @@
+{
+ "facts": "Network: Single intersection. Average delay fell from 54.3 to 36.1 seconds per vehicle, a change of -33.6 percent. Vehicles queued at signals averaged 22.7 before and 14.4 after. Total CO2 went from 623 to 537 kg, a change of -13.7 percent. CO2 from idling went from 159 to 101 kg. The slowest origin's delay went from 77.5 to 43.3 seconds. For comparison, sensor-based actuated signals had 36.3 seconds of delay. The new plan's delay is 0.7 percent lower than actuated signals.",
+ "text": "Here is a plain-language summary of the traffic engineering results:\n\nThe new plan at a single intersection improved traffic flow. Vehicles now wait an average of 36.1 seconds, down from 54.3 seconds. The number of vehicles queuing at signals decreased from 22.7 to 14.4. The plan also reduced CO2 emissions by 13.7%, from 623 kg to 537 kg. Idling emissions decreased from 159 kg to 101 kg. The slowest origin's delay was reduced from 77.5 seconds to 43.3 seconds.",
+ "source": "llama3, numbers verified"
+}

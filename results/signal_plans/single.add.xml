@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional>
+  <tlLogic id="C" type="static" programID="agent" offset="0">
+    <phase duration="36" state="GGgrrrrGGgrrrr" />
+    <phase duration="3" state="yyyrrrryyyrrrr" />
+    <phase duration="1" state="rrrrrrrrrrrrrr" />
+    <phase duration="12" state="rrrrrrGrrrrrrG" />
+    <phase duration="41" state="rrrGGGgrrrGGGg" />
+    <phase duration="3" state="rrryyyyrrryyyy" />
+    <phase duration="1" state="rrrrrrrrrrrrrr" />
+    <phase duration="5" state="rrGrrrrrrGrrrr" />
+  </tlLogic>
+</additional>

@@ -1,0 +1,94 @@
+{
+  "name": "actuated",
+  "tls": {
+    "A": {
+      "id": "A",
+      "stages": [
+        {
+          "state": "rrrGGGgrrrGGGGg",
+          "green": 12
+        },
+        {
+          "state": "rrrrrrGrrrrrrrG",
+          "green": 5
+        },
+        {
+          "state": "GGgrrrrGGgrrrrr",
+          "green": 21
+        },
+        {
+          "state": "rrGrrrrrrGrrrrr",
+          "green": 5
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    },
+    "B": {
+      "id": "B",
+      "stages": [
+        {
+          "state": "rrrGGGGgrrrGGGGg",
+          "green": 12
+        },
+        {
+          "state": "GGgrrrrrGGgrrrrr",
+          "green": 21
+        },
+        {
+          "state": "rrGrrrrrrrGrrrrr",
+          "green": 5
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    },
+    "C": {
+      "id": "C",
+      "stages": [
+        {
+          "state": "rrrGGGGgrrrGGGGg",
+          "green": 12
+        },
+        {
+          "state": "GGgrrrrrGGgrrrrr",
+          "green": 21
+        },
+        {
+          "state": "rrGrrrrrrrGrrrrr",
+          "green": 5
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    },
+    "D": {
+      "id": "D",
+      "stages": [
+        {
+          "state": "rrrGGGGgrrrGGGg",
+          "green": 12
+        },
+        {
+          "state": "rrrrrrrGrrrrrrG",
+          "green": 5
+        },
+        {
+          "state": "GGgrrrrrGGgrrrr",
+          "green": 21
+        },
+        {
+          "state": "rrGrrrrrrrGrrrr",
+          "green": 5
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    }
+  },
+  "actuated": true
+}

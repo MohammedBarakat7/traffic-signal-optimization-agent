@@ -1,0 +1,30 @@
+{
+  "name": "actuated",
+  "tls": {
+    "C": {
+      "id": "C",
+      "stages": [
+        {
+          "state": "rrrGGGgrrrGGGg",
+          "green": 12
+        },
+        {
+          "state": "rrrrrrGrrrrrrG",
+          "green": 5
+        },
+        {
+          "state": "GGgrrrrGGgrrrr",
+          "green": 18
+        },
+        {
+          "state": "rrGrrrrrrGrrrr",
+          "green": 5
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    }
+  },
+  "actuated": true
+}

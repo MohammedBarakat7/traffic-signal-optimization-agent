@@ -1,0 +1,94 @@
+{
+  "name": "corridor_llama_pure",
+  "tls": {
+    "A": {
+      "id": "A",
+      "stages": [
+        {
+          "state": "rrrGGGgrrrGGGGg",
+          "green": 67
+        },
+        {
+          "state": "rrrrrrGrrrrrrrG",
+          "green": 25
+        },
+        {
+          "state": "GGgrrrrGGgrrrrr",
+          "green": 21
+        },
+        {
+          "state": "rrGrrrrrrGrrrrr",
+          "green": 6
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    },
+    "B": {
+      "id": "B",
+      "stages": [
+        {
+          "state": "rrrGGGGgrrrGGGGg",
+          "green": 80
+        },
+        {
+          "state": "GGgrrrrrGGgrrrrr",
+          "green": 33
+        },
+        {
+          "state": "rrGrrrrrrrGrrrrr",
+          "green": 10
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    },
+    "C": {
+      "id": "C",
+      "stages": [
+        {
+          "state": "rrrGGGGgrrrGGGGg",
+          "green": 80
+        },
+        {
+          "state": "GGgrrrrrGGgrrrrr",
+          "green": 34
+        },
+        {
+          "state": "rrGrrrrrrrGrrrrr",
+          "green": 9
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    },
+    "D": {
+      "id": "D",
+      "stages": [
+        {
+          "state": "rrrGGGGgrrrGGGg",
+          "green": 61
+        },
+        {
+          "state": "rrrrrrrGrrrrrrG",
+          "green": 25
+        },
+        {
+          "state": "GGgrrrrrGGgrrrr",
+          "green": 27
+        },
+        {
+          "state": "rrGrrrrrrrGrrrr",
+          "green": 6
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    }
+  },
+  "actuated": false
+}

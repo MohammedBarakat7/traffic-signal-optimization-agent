@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "signal-agent"
+version = "1.0.0"
+description = "Traffic Signal Optimization Agent: Llama 3 and SUMO closed-loop signal timing"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "eclipse-sumo>=1.28",
+    "libsumo>=1.28",
+    "traci>=1.28",
+    "sumolib>=1.28",
+    "numpy",
+    "pandas",
+    "scipy",
+    "matplotlib",
+    "pydantic>=2",
+    "pyyaml",
+    "requests",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+signal-agent = "signal_agent.cli:main"
+
+[tool.setuptools]
+packages = ["signal_agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

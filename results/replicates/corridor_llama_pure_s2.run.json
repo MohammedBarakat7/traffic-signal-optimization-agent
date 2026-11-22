@@ -1,0 +1,503 @@
+{
+ "summary": {
+  "scenario": "corridor",
+  "policy": "llama_pure",
+  "start_score": 86.75,
+  "best_score": 71.86,
+  "gain_pct": 17.16,
+  "trials": 24,
+  "accepted": 2,
+  "invalid_attempts": 43,
+  "llm_trials": 24,
+  "llm_accepted": 2,
+  "no_action": 9,
+  "gain_by_source": {
+   "llama": 14.88
+  },
+  "fallbacks": 0,
+  "llm_latency_s": 1319.6,
+  "sim_runs": 55,
+  "stopped": "budget"
+ },
+ "best_metrics": {
+  "vehicles": 3347.8,
+  "completed": 3347.8,
+  "unfinished": 0.0,
+  "mean_delay": 71.86207041767916,
+  "p95_delay": 137.2524,
+  "mean_wait": 52.94209985994928,
+  "mean_travel": 158.05681938651895,
+  "co2_kg": 1049.807595412,
+  "fuel_kg": 340.335998028,
+  "teleports": 0.0,
+  "collisions": 0.0,
+  "insertion_backlog": 0.0,
+  "mean_queue": 38.77155555555556,
+  "max_queue": 135.0,
+  "spillback_pct": 0.005,
+  "idle_co2_kg": 269.7853551128003,
+  "throughput": 3347.8,
+  "worst_origin_delay": 103.84373954664098
+ },
+ "history": [
+  {
+   "iteration": 1,
+   "source": "llama",
+   "action": "shift_green(A,give_to=1,take_from=0,3s)",
+   "diagnosis": "Signal A, stage 1 has NEEDS GREEN; Signal D, stage 1 has spare 23.",
+   "invalid_attempts": 0,
+   "errors": [],
+   "llm_latency_s": 12.45,
+   "llm_tokens": 992,
+   "score_before": 86.74909087737649,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 88.04841709349114,
+   "mean_delay": 88.00147264904669,
+   "worst_origin": 177.06342831950585,
+   "spillback": 0.09388888888888888,
+   "cycle": 150
+  },
+  {
+   "iteration": 2,
+   "source": "llama",
+   "action": "set_cycle(135)",
+   "diagnosis": "A stage 1 has residual 2.5; stage 2 has spare 62.",
+   "invalid_attempts": 1,
+   "errors": [
+    "repeat"
+   ],
+   "llm_latency_s": 45.43,
+   "llm_tokens": 2069,
+   "score_before": 86.74909087737649,
+   "accepted": true,
+   "reason": "accepted",
+   "score": 78.85420712577341,
+   "mean_delay": 78.84337379244008,
+   "worst_origin": 129.5574647107956,
+   "spillback": 0.021666666666666667,
+   "cycle": 135
+  },
+  {
+   "iteration": 3,
+   "source": "llama",
+   "action": "shift_green(A,give_to=1,take_from=0,3s)",
+   "diagnosis": "Signal A stage 1 has residual 2.6; stage 2 has spare 52.",
+   "invalid_attempts": 0,
+   "errors": [],
+   "llm_latency_s": 11.87,
+   "llm_tokens": 1031,
+   "score_before": 78.85420712577341,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 79.15794703511474,
+   "mean_delay": 79.15100259067029,
+   "worst_origin": 120.91950983871554,
+   "spillback": 0.01388888888888889,
+   "cycle": 135
+  },
+  {
+   "iteration": 4,
+   "source": "llama",
+   "action": "shift_green(A,give_to=1,take_from=0,2s)",
+   "diagnosis": "Signal A stage 1 has residual 2.6; spare 23. Need to give green.",
+   "invalid_attempts": 1,
+   "errors": [
+    "repeat"
+   ],
+   "llm_latency_s": 27.66,
+   "llm_tokens": 2168,
+   "score_before": 78.85420712577341,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 79.46089954268152,
+   "mean_delay": 79.44673287601486,
+   "worst_origin": 127.79178331763367,
+   "spillback": 0.028333333333333332,
+   "cycle": 135
+  },
+  {
+   "iteration": 5,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal A stage 1 has NEEDS GREEN; stage 2 has spare 52.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "tool: A stage 2 has 21s and a safety minimum of 21s, so at most 0s can move",
+    "tool: A stage 2 has 21s and a safety minimum of 21s, so at most 0s can move"
+   ],
+   "llm_latency_s": 43.69,
+   "llm_tokens": 3367,
+   "score_before": 78.85420712577341,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 78.85420712577341
+  },
+  {
+   "iteration": 6,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal A, stage 1 needs green; spare 23s in stage 0.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "tool: A stage 2 has 21s and a safety minimum of 21s, so at most 0s can move",
+    "repeat"
+   ],
+   "llm_latency_s": 46.03,
+   "llm_tokens": 3429,
+   "score_before": 78.85420712577341,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 78.85420712577341
+  },
+  {
+   "iteration": 7,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal A, stage 1 has NEEDS GREEN; stage 0 has spare 52.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 65.4,
+   "llm_tokens": 3387,
+   "score_before": 78.85420712577341,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 78.85420712577341
+  },
+  {
+   "iteration": 8,
+   "source": "llama",
+   "action": "shift_green(A,give_to=1,take_from=0,2s) + set_cycle(120)",
+   "diagnosis": "Signal A, stage 1 has residual 2.6 and needs green.",
+   "invalid_attempts": 1,
+   "errors": [
+    "repeat"
+   ],
+   "llm_latency_s": 53.9,
+   "llm_tokens": 2259,
+   "score_before": 78.85420712577341,
+   "accepted": true,
+   "reason": "accepted",
+   "score": 71.86457041767918,
+   "mean_delay": 71.86207041767916,
+   "worst_origin": 103.84373954664098,
+   "spillback": 0.005,
+   "cycle": 120
+  },
+  {
+   "iteration": 9,
+   "source": "llama",
+   "action": "shift_green(D,give_to=1,take_from=2,3s)",
+   "diagnosis": "Dn_D stage 1 has residual 1.1; stage 2 has spare 41.",
+   "invalid_attempts": 0,
+   "errors": [],
+   "llm_latency_s": 39.61,
+   "llm_tokens": 1110,
+   "score_before": 71.86457041767918,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 78.41957924685296,
+   "mean_delay": 78.39152369129741,
+   "worst_origin": 178.0232828325482,
+   "spillback": 0.05611111111111111,
+   "cycle": 120
+  },
+  {
+   "iteration": 10,
+   "source": "llama",
+   "action": "shift_green(D,give_to=1,take_from=0,6s)",
+   "diagnosis": "Dn_D has residual 0.7; stage 1 has spare 17.",
+   "invalid_attempts": 2,
+   "errors": [
+    "tool: A stage 2 has 21s and a safety minimum of 21s, so at most 0s can move",
+    "repeat"
+   ],
+   "llm_latency_s": 68.52,
+   "llm_tokens": 3405,
+   "score_before": 71.86457041767918,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 75.06887899363964,
+   "mean_delay": 75.06749010475076,
+   "worst_origin": 110.08100570831496,
+   "spillback": 0.0027777777777777775,
+   "cycle": 120
+  },
+  {
+   "iteration": 11,
+   "source": "llama",
+   "action": "shift_green(D,give_to=1,take_from=0,3s)",
+   "diagnosis": "A stage 1 has NEEDS GREEN, D stage 2 has spare 41, and D stage 0 has residual 0.7.",
+   "invalid_attempts": 2,
+   "errors": [
+    "repeat",
+    "tool: A stage 2 has 21s and a safety minimum of 21s, so at most 0s can move"
+   ],
+   "llm_latency_s": 71.15,
+   "llm_tokens": 3455,
+   "score_before": 71.86457041767918,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 73.5795375533182,
+   "mean_delay": 73.57509310887376,
+   "worst_origin": 107.66073667077826,
+   "spillback": 0.008888888888888889,
+   "cycle": 120
+  },
+  {
+   "iteration": 12,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "A stage 1 has residual 2.3; D stage 2 has spare 13.6.",
+   "invalid_attempts": 3,
+   "errors": [
+    "tool: D stage 2 has 24s and a safety minimum of 21s, so at most 3s can move",
+    "repeat",
+    "tool: A stage 2 has 21s and a safety minimum of 21s, so at most 0s can move"
+   ],
+   "llm_latency_s": 71.38,
+   "llm_tokens": 3487,
+   "score_before": 71.86457041767918,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 71.86457041767918
+  },
+  {
+   "iteration": 13,
+   "source": "llama",
+   "action": "shift_green(A,give_to=1,take_from=0,3s)",
+   "diagnosis": "A stage 1 has residual 2.3; stage 2 has spare 20.",
+   "invalid_attempts": 2,
+   "errors": [
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 69.3,
+   "llm_tokens": 3480,
+   "score_before": 71.86457041767918,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 72.9903520554324,
+   "mean_delay": 72.98840761098793,
+   "worst_origin": 105.79415769660295,
+   "spillback": 0.0038888888888888888,
+   "cycle": 120
+  },
+  {
+   "iteration": 14,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal D stage 1 has NEEDS GREEN; stage 2 has spare 41.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "tool: A stage 3 has 5s and a safety minimum of 5s, so at most 0s can move",
+    "repeat"
+   ],
+   "llm_latency_s": 72.19,
+   "llm_tokens": 3485,
+   "score_before": 71.86457041767918,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 71.86457041767918
+  },
+  {
+   "iteration": 15,
+   "source": "llama",
+   "action": "shift_green(D,give_to=1,take_from=0,4s)",
+   "diagnosis": "Signal D stage 1 has residual 1.1 and needs green.",
+   "invalid_attempts": 1,
+   "errors": [
+    "repeat"
+   ],
+   "llm_latency_s": 53.43,
+   "llm_tokens": 2272,
+   "score_before": 71.86457041767918,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 73.9595703867333,
+   "mean_delay": 73.9570703867333,
+   "worst_origin": 106.75119238131751,
+   "spillback": 0.005,
+   "cycle": 120
+  },
+  {
+   "iteration": 16,
+   "source": "llama",
+   "action": "shift_green(D,give_to=1,take_from=2,2s)",
+   "diagnosis": "Dn_D stage 1 has residual 1.1; stage 2 has spare 3.",
+   "invalid_attempts": 0,
+   "errors": [],
+   "llm_latency_s": 40.27,
+   "llm_tokens": 1120,
+   "score_before": 71.86457041767918,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 74.78100852784176,
+   "mean_delay": 74.76545297228621,
+   "worst_origin": 133.89992736250514,
+   "spillback": 0.03111111111111111,
+   "cycle": 120
+  },
+  {
+   "iteration": 17,
+   "source": "llama",
+   "action": "shift_green(A,give_to=1,take_from=0,2s)",
+   "diagnosis": "A stage 1 has residual 2.2; stage 0 has spare 41.",
+   "invalid_attempts": 2,
+   "errors": [
+    "tool: A stage 2 has 21s and a safety minimum of 21s, so at most 0s can move",
+    "repeat"
+   ],
+   "llm_latency_s": 68.61,
+   "llm_tokens": 3437,
+   "score_before": 71.86457041767918,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 72.21669195846917,
+   "mean_delay": 72.21530306958027,
+   "worst_origin": 103.59648294440376,
+   "spillback": 0.0027777777777777775,
+   "cycle": 120
+  },
+  {
+   "iteration": 18,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal A, stage 1 has NEEDS GREEN; stage 2 has spare 21.",
+   "invalid_attempts": 3,
+   "errors": [
+    "tool: A stage 2 has 21s and a safety minimum of 21s, so at most 0s can move",
+    "tool: A stage 2 has 21s and a safety minimum of 21s, so at most 0s can move",
+    "tool: A stage 2 has 21s and a safety minimum of 21s, so at most 0s can move"
+   ],
+   "llm_latency_s": 66.11,
+   "llm_tokens": 3475,
+   "score_before": 71.86457041767918,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 71.86457041767918
+  },
+  {
+   "iteration": 19,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal A, stage 1 has residual 2.2, stage 2 has spare 17.",
+   "invalid_attempts": 3,
+   "errors": [
+    "tool: A stage 2 has 21s and a safety minimum of 21s, so at most 0s can move",
+    "repeat",
+    "tool: A stage 2 has 21s and a safety minimum of 21s, so at most 0s can move"
+   ],
+   "llm_latency_s": 68.27,
+   "llm_tokens": 3434,
+   "score_before": 71.86457041767918,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 71.86457041767918
+  },
+  {
+   "iteration": 20,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "D stage 1 has residual 1.1; A stage 2 has spare 20.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "tool: D stage 3 has 5s and a safety minimum of 5s, so at most 0s can move",
+    "repeat"
+   ],
+   "llm_latency_s": 69.39,
+   "llm_tokens": 3436,
+   "score_before": 71.86457041767918,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 71.86457041767918
+  },
+  {
+   "iteration": 21,
+   "source": "llama",
+   "action": "shift_green(D,give_to=1,take_from=2,2s) + shift_green(A,give_to=1,take_from=0,1s)",
+   "diagnosis": "Signal D, stage 1 has NEEDS GREEN; Signal A, stage 1 has NEEDS GREEN.",
+   "invalid_attempts": 1,
+   "errors": [
+    "tool: A stage 2 has 21s and a safety minimum of 21s, so at most 0s can move"
+   ],
+   "llm_latency_s": 58.86,
+   "llm_tokens": 2289,
+   "score_before": 71.86457041767918,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 75.35485163592831,
+   "mean_delay": 75.33985163592831,
+   "worst_origin": 137.20394945918946,
+   "spillback": 0.03,
+   "cycle": 120
+  },
+  {
+   "iteration": 22,
+   "source": "llama",
+   "action": "shift_green(A,give_to=1,take_from=0,5s)",
+   "diagnosis": "Signal A, stage 1 has residual 2.3; stage 0 has spare 20.",
+   "invalid_attempts": 1,
+   "errors": [
+    "repeat"
+   ],
+   "llm_latency_s": 54.92,
+   "llm_tokens": 2289,
+   "score_before": 71.86457041767918,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 73.99365992424494,
+   "mean_delay": 73.99227103535604,
+   "worst_origin": 109.42128080332955,
+   "spillback": 0.0027777777777777775,
+   "cycle": 120
+  },
+  {
+   "iteration": 23,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "D stage 1 has NEEDS GREEN; stage 2 has spare 41.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "tool: A stage 3 has 5s and a safety minimum of 5s, so at most 0s can move",
+    "repeat"
+   ],
+   "llm_latency_s": 69.38,
+   "llm_tokens": 3448,
+   "score_before": 71.86457041767918,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 71.86457041767918
+  },
+  {
+   "iteration": 24,
+   "source": "llama",
+   "action": "shift_green(A,give_to=1,take_from=0,2s) + shift_green(D,give_to=1,take_from=0,1s)",
+   "diagnosis": "Dn_D stage 1 has need for green.",
+   "invalid_attempts": 2,
+   "errors": [
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 71.78,
+   "llm_tokens": 3473,
+   "score_before": 71.86457041767918,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 72.94847680872508,
+   "mean_delay": 72.94597680872508,
+   "worst_origin": 105.76107021043109,
+   "spillback": 0.005,
+   "cycle": 120
+  }
+ ]
+}

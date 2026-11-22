@@ -1,0 +1,30 @@
+{
+  "name": "single_hybrid",
+  "tls": {
+    "C": {
+      "id": "C",
+      "stages": [
+        {
+          "state": "GGgrrrrGGgrrrr",
+          "green": 40
+        },
+        {
+          "state": "rrrrrrGrrrrrrG",
+          "green": 8
+        },
+        {
+          "state": "rrrGGGgrrrGGGg",
+          "green": 51
+        },
+        {
+          "state": "rrGrrrrrrGrrrr",
+          "green": 5
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    }
+  },
+  "actuated": false
+}

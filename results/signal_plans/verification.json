@@ -1,0 +1,86 @@
+{
+ "single": {
+  "file": "results/signal_plans/single.add.xml",
+  "safety_violations": [],
+  "replays": [
+   {
+    "seed": 9001,
+    "pipeline_delay": 37.1223,
+    "cli_delay": 37.1223,
+    "difference": 0.0,
+    "match": true
+   },
+   {
+    "seed": 9002,
+    "pipeline_delay": 36.0459,
+    "cli_delay": 36.0459,
+    "difference": 0.0,
+    "match": true
+   },
+   {
+    "seed": 9003,
+    "pipeline_delay": 35.4401,
+    "cli_delay": 35.4401,
+    "difference": 0.0,
+    "match": true
+   }
+  ],
+  "verified": true
+ },
+ "corridor": {
+  "file": "results/signal_plans/corridor.add.xml",
+  "safety_violations": [],
+  "replays": [
+   {
+    "seed": 9001,
+    "pipeline_delay": 56.3432,
+    "cli_delay": 56.3432,
+    "difference": 0.0,
+    "match": true
+   },
+   {
+    "seed": 9002,
+    "pipeline_delay": 55.3589,
+    "cli_delay": 55.3589,
+    "difference": 0.0,
+    "match": true
+   },
+   {
+    "seed": 9003,
+    "pipeline_delay": 55.4621,
+    "cli_delay": 55.4621,
+    "difference": 0.0,
+    "match": true
+   }
+  ],
+  "verified": true
+ },
+ "grid": {
+  "file": "results/signal_plans/grid.add.xml",
+  "safety_violations": [],
+  "replays": [
+   {
+    "seed": 9001,
+    "pipeline_delay": 63.3601,
+    "cli_delay": 63.3601,
+    "difference": 0.0,
+    "match": true
+   },
+   {
+    "seed": 9002,
+    "pipeline_delay": 64.5116,
+    "cli_delay": 64.5116,
+    "difference": 0.0,
+    "match": true
+   },
+   {
+    "seed": 9003,
+    "pipeline_delay": 63.2957,
+    "cli_delay": 63.2957,
+    "difference": 0.0,
+    "match": true
+   }
+  ],
+  "verified": true
+ }
+}

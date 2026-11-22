@@ -1,0 +1,198 @@
+{
+  "name": "grid_llama",
+  "tls": {
+    "G00": {
+      "id": "G00",
+      "stages": [
+        {
+          "state": "rrrGGGgrrrrGGGGg",
+          "green": 24
+        },
+        {
+          "state": "rrrrrrGrrrrrrrrG",
+          "green": 5
+        },
+        {
+          "state": "GGgrrrrGGGgrrrrr",
+          "green": 25
+        },
+        {
+          "state": "rrGrrrrrrrGrrrrr",
+          "green": 5
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    },
+    "G01": {
+      "id": "G01",
+      "stages": [
+        {
+          "state": "rrrGGGGgrrrrGGGGg",
+          "green": 37
+        },
+        {
+          "state": "GGgrrrrrGGGgrrrrr",
+          "green": 21
+        },
+        {
+          "state": "rrGrrrrrrrrGrrrrr",
+          "green": 5
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    },
+    "G02": {
+      "id": "G02",
+      "stages": [
+        {
+          "state": "rrrGGGGgrrrrGGGg",
+          "green": 24
+        },
+        {
+          "state": "rrrrrrrGrrrrrrrG",
+          "green": 5
+        },
+        {
+          "state": "GGgrrrrrGGGgrrrr",
+          "green": 25
+        },
+        {
+          "state": "rrGrrrrrrrrGrrrr",
+          "green": 5
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    },
+    "G10": {
+      "id": "G10",
+      "stages": [
+        {
+          "state": "GGGgrrrrGGGgrrrrr",
+          "green": 23
+        },
+        {
+          "state": "rrrrGGGgrrrrGGGGg",
+          "green": 35
+        },
+        {
+          "state": "rrrrrrrGrrrrrrrrG",
+          "green": 5
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    },
+    "G11": {
+      "id": "G11",
+      "stages": [
+        {
+          "state": "rrrrGGGGgrrrrGGGGg",
+          "green": 38
+        },
+        {
+          "state": "GGGgrrrrrGGGgrrrrr",
+          "green": 29
+        }
+      ],
+      "offset": 27,
+      "yellow": 3,
+      "all_red": 1
+    },
+    "G12": {
+      "id": "G12",
+      "stages": [
+        {
+          "state": "rrrrGGGGgrrrrGGGg",
+          "green": 32
+        },
+        {
+          "state": "rrrrrrrrGrrrrrrrG",
+          "green": 5
+        },
+        {
+          "state": "GGGgrrrrrGGGgrrrr",
+          "green": 26
+        }
+      ],
+      "offset": 55,
+      "yellow": 3,
+      "all_red": 1
+    },
+    "G20": {
+      "id": "G20",
+      "stages": [
+        {
+          "state": "rrrrGGGgrrrGGGGg",
+          "green": 24
+        },
+        {
+          "state": "rrrrrrrGrrrrrrrG",
+          "green": 5
+        },
+        {
+          "state": "GGGgrrrrGGgrrrrr",
+          "green": 25
+        },
+        {
+          "state": "rrrGrrrrrrGrrrrr",
+          "green": 5
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    },
+    "G21": {
+      "id": "G21",
+      "stages": [
+        {
+          "state": "rrrrGGGGgrrrGGGGg",
+          "green": 29
+        },
+        {
+          "state": "GGGgrrrrrGGgrrrrr",
+          "green": 29
+        },
+        {
+          "state": "rrrGrrrrrrrGrrrrr",
+          "green": 5
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    },
+    "G22": {
+      "id": "G22",
+      "stages": [
+        {
+          "state": "rrrrGGGGgrrrGGGg",
+          "green": 24
+        },
+        {
+          "state": "rrrrrrrrGrrrrrrG",
+          "green": 5
+        },
+        {
+          "state": "GGGgrrrrrGGgrrrr",
+          "green": 25
+        },
+        {
+          "state": "rrrGrrrrrrrGrrrr",
+          "green": 5
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    }
+  },
+  "actuated": false
+}

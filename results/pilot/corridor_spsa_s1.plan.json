@@ -1,0 +1,94 @@
+{
+  "name": "corridor_spsa",
+  "tls": {
+    "A": {
+      "id": "A",
+      "stages": [
+        {
+          "state": "rrrGGGgrrrGGGGg",
+          "green": 35
+        },
+        {
+          "state": "rrrrrrGrrrrrrrG",
+          "green": 5
+        },
+        {
+          "state": "GGgrrrrGGgrrrrr",
+          "green": 37
+        },
+        {
+          "state": "rrGrrrrrrGrrrrr",
+          "green": 5
+        }
+      ],
+      "offset": 1,
+      "yellow": 3,
+      "all_red": 1
+    },
+    "B": {
+      "id": "B",
+      "stages": [
+        {
+          "state": "rrrGGGGgrrrGGGGg",
+          "green": 48
+        },
+        {
+          "state": "GGgrrrrrGGgrrrrr",
+          "green": 33
+        },
+        {
+          "state": "rrGrrrrrrrGrrrrr",
+          "green": 5
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    },
+    "C": {
+      "id": "C",
+      "stages": [
+        {
+          "state": "rrrGGGGgrrrGGGGg",
+          "green": 41
+        },
+        {
+          "state": "GGgrrrrrGGgrrrrr",
+          "green": 39
+        },
+        {
+          "state": "rrGrrrrrrrGrrrrr",
+          "green": 6
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    },
+    "D": {
+      "id": "D",
+      "stages": [
+        {
+          "state": "rrrGGGGgrrrGGGg",
+          "green": 42
+        },
+        {
+          "state": "rrrrrrrGrrrrrrG",
+          "green": 5
+        },
+        {
+          "state": "GGgrrrrrGGgrrrr",
+          "green": 28
+        },
+        {
+          "state": "rrGrrrrrrrGrrrr",
+          "green": 7
+        }
+      ],
+      "offset": 5,
+      "yellow": 3,
+      "all_red": 1
+    }
+  },
+  "actuated": false
+}

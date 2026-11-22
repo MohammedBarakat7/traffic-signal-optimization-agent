@@ -1,0 +1,492 @@
+{
+ "summary": {
+  "scenario": "grid",
+  "policy": "llama_pure",
+  "start_score": 74.38,
+  "best_score": 68.45,
+  "gain_pct": 7.97,
+  "trials": 24,
+  "accepted": 5,
+  "invalid_attempts": 49,
+  "llm_trials": 24,
+  "llm_accepted": 5,
+  "no_action": 13,
+  "gain_by_source": {
+   "llama": 5.92
+  },
+  "fallbacks": 0,
+  "llm_latency_s": 1398.1,
+  "sim_runs": 20,
+  "stopped": "budget"
+ },
+ "best_metrics": {
+  "vehicles": 4580.0,
+  "completed": 4580.0,
+  "unfinished": 0.0,
+  "mean_delay": 68.45105124235982,
+  "p95_delay": 119.10359999999999,
+  "mean_wait": 46.05774066732975,
+  "mean_travel": 169.81456098267628,
+  "co2_kg": 1597.4896145440002,
+  "fuel_kg": 517.887556594,
+  "teleports": 0.0,
+  "collisions": 0.0,
+  "insertion_backlog": 0.0,
+  "mean_queue": 46.96288888888889,
+  "max_queue": 162.4,
+  "spillback_pct": 0.0,
+  "idle_co2_kg": 323.80846263242313,
+  "throughput": 4580.0,
+  "worst_origin_delay": 86.23382721939294
+ },
+ "history": [
+  {
+   "iteration": 1,
+   "source": "llama",
+   "action": "shift_green(G10,give_to=1,take_from=0,1s)",
+   "diagnosis": "G10 stage 1 has 6s and a safety minimum of 5s, so at most 1s can move",
+   "invalid_attempts": 1,
+   "errors": [
+    "tool: G10 stage 1 has 6s and a safety minimum of 5s, so at most 1s can move"
+   ],
+   "llm_latency_s": 46.01,
+   "llm_tokens": 1915,
+   "score_before": 74.37605094166625,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 74.68233474718826,
+   "mean_delay": 74.68233474718826,
+   "worst_origin": 83.49020300799727,
+   "spillback": 0.0,
+   "cycle": 90
+  },
+  {
+   "iteration": 2,
+   "source": "llama",
+   "action": "set_cycle(75)",
+   "diagnosis": "G10 stage 0 has residual 0.2; G11 stage 0 has spare 26.",
+   "invalid_attempts": 0,
+   "errors": [],
+   "llm_latency_s": 34.38,
+   "llm_tokens": 950,
+   "score_before": 74.37605094166625,
+   "accepted": true,
+   "reason": "accepted",
+   "score": 71.2362649231682,
+   "mean_delay": 71.2362649231682,
+   "worst_origin": 87.84713851358286,
+   "spillback": 0.0,
+   "cycle": 75
+  },
+  {
+   "iteration": 3,
+   "source": "llama",
+   "action": "shift_green(G10,give_to=0,take_from=2,3s)",
+   "diagnosis": "G10 stage 0 has residual 8.1; stage 2 has spare 14.",
+   "invalid_attempts": 1,
+   "errors": [
+    "tool: G10 stage 1 has 5s and a safety minimum of 5s, so at most 0s can move"
+   ],
+   "llm_latency_s": 50.41,
+   "llm_tokens": 2042,
+   "score_before": 71.2362649231682,
+   "accepted": true,
+   "reason": "accepted",
+   "score": 70.79071462526639,
+   "mean_delay": 70.79071462526639,
+   "worst_origin": 88.49475717384202,
+   "spillback": 0.0,
+   "cycle": 75
+  },
+  {
+   "iteration": 4,
+   "source": "llama",
+   "action": "shift_green(G11,give_to=0,take_from=1,5s)",
+   "diagnosis": "G11 stage 0 has residual 0.8; stage 1 has spare 12.",
+   "invalid_attempts": 0,
+   "errors": [],
+   "llm_latency_s": 35.61,
+   "llm_tokens": 1005,
+   "score_before": 70.79071462526639,
+   "accepted": true,
+   "reason": "accepted",
+   "score": 69.07520612746153,
+   "mean_delay": 69.07520612746153,
+   "worst_origin": 86.73060494156111,
+   "spillback": 0.0,
+   "cycle": 75
+  },
+  {
+   "iteration": 5,
+   "source": "llama",
+   "action": "shift_green(G11,give_to=0,take_from=1,3s)",
+   "diagnosis": "G11 stage 0 has residual 1.3; stage 1 has spare 7.",
+   "invalid_attempts": 0,
+   "errors": [],
+   "llm_latency_s": 37.74,
+   "llm_tokens": 1039,
+   "score_before": 69.07520612746153,
+   "accepted": true,
+   "reason": "accepted",
+   "score": 68.67947358585306,
+   "mean_delay": 68.67947358585306,
+   "worst_origin": 86.94834396733867,
+   "spillback": 0.0,
+   "cycle": 75
+  },
+  {
+   "iteration": 6,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "G11 stage 0 has residual 1.2; stage 1 has spare 25.",
+   "invalid_attempts": 3,
+   "errors": [
+    "tool: G11 stage 1 has 25s and a safety minimum of 21s, so at most 4s can move",
+    "tool: G11 only has stages 0 to 1",
+    "tool: G11 stage 1 has 25s and a safety minimum of 21s, so at most 4s can move"
+   ],
+   "llm_latency_s": 48.4,
+   "llm_tokens": 3278,
+   "score_before": 68.67947358585306,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 68.67947358585306
+  },
+  {
+   "iteration": 7,
+   "source": "llama",
+   "action": "shift_green(G11,give_to=0,take_from=1,3s)",
+   "diagnosis": "G11 stage 0 has residual 1.2; stage 1 has spare 27.",
+   "invalid_attempts": 0,
+   "errors": [],
+   "llm_latency_s": 38.03,
+   "llm_tokens": 1056,
+   "score_before": 68.67947358585306,
+   "accepted": true,
+   "reason": "accepted",
+   "score": 68.45105124235982,
+   "mean_delay": 68.45105124235982,
+   "worst_origin": 86.23382721939294,
+   "spillback": 0.0,
+   "cycle": 75
+  },
+  {
+   "iteration": 8,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "G11 stage 0 has residual 1.1; stage 1 has spare 22.",
+   "invalid_attempts": 3,
+   "errors": [
+    "tool: G11 stage 1 has 22s and a safety minimum of 21s, so at most 1s can move",
+    "tool: order must be a permutation of 0..1, got [1, 0, 2]",
+    "tool: G11 stage 1 has 22s and a safety minimum of 21s, so at most 1s can move"
+   ],
+   "llm_latency_s": 71.8,
+   "llm_tokens": 3276,
+   "score_before": 68.45105124235982,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 68.45105124235982
+  },
+  {
+   "iteration": 9,
+   "source": "llama",
+   "action": "shift_green(G11,give_to=0,take_from=1,1s)",
+   "diagnosis": "G11 stage 0 has residual 1.1; stage 1 has spare 21.",
+   "invalid_attempts": 2,
+   "errors": [
+    "tool: G11 stage 1 has 22s and a safety minimum of 21s, so at most 1s can move",
+    "tool: G11 stage 1 has 22s and a safety minimum of 21s, so at most 1s can move"
+   ],
+   "llm_latency_s": 71.03,
+   "llm_tokens": 3260,
+   "score_before": 68.45105124235982,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 68.44132980047257,
+   "mean_delay": 68.44132980047257,
+   "worst_origin": 86.26422797606202,
+   "spillback": 0.0,
+   "cycle": 75
+  },
+  {
+   "iteration": 10,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "G11 stage 0 needs 3s; stage 1 has spare 23.",
+   "invalid_attempts": 3,
+   "errors": [
+    "tool: G11 stage 1 has 22s and a safety minimum of 21s, so at most 1s can move",
+    "repeat",
+    "tool: G11 stage 1 has 22s and a safety minimum of 21s, so at most 1s can move"
+   ],
+   "llm_latency_s": 72.53,
+   "llm_tokens": 3264,
+   "score_before": 68.45105124235982,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 68.45105124235982
+  },
+  {
+   "iteration": 11,
+   "source": "llama",
+   "action": "set_cycle(80)",
+   "diagnosis": "G11 stage 0 has residual 1.1, stage 1 has spare 30.",
+   "invalid_attempts": 2,
+   "errors": [
+    "tool: G11 stage 1 has 22s and a safety minimum of 21s, so at most 1s can move",
+    "repeat"
+   ],
+   "llm_latency_s": 68.82,
+   "llm_tokens": 3210,
+   "score_before": 68.45105124235982,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 70.38342075294553,
+   "mean_delay": 70.38342075294553,
+   "worst_origin": 85.38959391679921,
+   "spillback": 0.0,
+   "cycle": 80
+  },
+  {
+   "iteration": 12,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "G11 stage 0 needs green; G11 stage 1 has spare 28.",
+   "invalid_attempts": 3,
+   "errors": [
+    "tool: G11 stage 1 has 22s and a safety minimum of 21s, so at most 1s can move",
+    "repeat",
+    "tool: G11 stage 1 has 22s and a safety minimum of 21s, so at most 1s can move"
+   ],
+   "llm_latency_s": 72.49,
+   "llm_tokens": 3232,
+   "score_before": 68.45105124235982,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 68.45105124235982
+  },
+  {
+   "iteration": 13,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "G11 stage 0 has residual 1.1; stage 1 has spare 20.",
+   "invalid_attempts": 3,
+   "errors": [
+    "tool: G11 stage 1 has 22s and a safety minimum of 21s, so at most 1s can move",
+    "tool: G11 stage 1 has 22s and a safety minimum of 21s, so at most 1s can move",
+    "repeat"
+   ],
+   "llm_latency_s": 68.76,
+   "llm_tokens": 3204,
+   "score_before": 68.45105124235982,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 68.45105124235982
+  },
+  {
+   "iteration": 14,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "G11 stage 0 has residual 1.1; stage 1 has spare 30.",
+   "invalid_attempts": 3,
+   "errors": [
+    "tool: G11 stage 1 has 22s and a safety minimum of 21s, so at most 1s can move",
+    "repeat",
+    "tool: G11 stage 1 has 22s and a safety minimum of 21s, so at most 1s can move"
+   ],
+   "llm_latency_s": 65.94,
+   "llm_tokens": 3201,
+   "score_before": 68.45105124235982,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 68.45105124235982
+  },
+  {
+   "iteration": 15,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "G11 stage 0 has residual 1.1; stage 1 has spare 21.",
+   "invalid_attempts": 3,
+   "errors": [
+    "tool: G11 only has stages 0 to 1",
+    "tool: G11 stage 1 has 22s and a safety minimum of 21s, so at most 1s can move",
+    "repeat"
+   ],
+   "llm_latency_s": 63.53,
+   "llm_tokens": 3147,
+   "score_before": 68.45105124235982,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 68.45105124235982
+  },
+  {
+   "iteration": 16,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "G11 stage 0 has residual 1.1; stage 1 has spare 1.",
+   "invalid_attempts": 3,
+   "errors": [
+    "tool: give_to and take_from must differ",
+    "tool: G11 only has stages 0 to 1",
+    "repeat"
+   ],
+   "llm_latency_s": 63.06,
+   "llm_tokens": 3129,
+   "score_before": 68.45105124235982,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 68.45105124235982
+  },
+  {
+   "iteration": 17,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "G11 stage 0 has residual 1.1; stage 1 has spare 22.",
+   "invalid_attempts": 3,
+   "errors": [
+    "tool: G11 only has stages 0 to 1",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 61.85,
+   "llm_tokens": 3119,
+   "score_before": 68.45105124235982,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 68.45105124235982
+  },
+  {
+   "iteration": 18,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "G11 stage 0 has residual 1.1; stage 0 has spare 30.",
+   "invalid_attempts": 3,
+   "errors": [
+    "tool: give_to and take_from must differ",
+    "tool: G11 stage 1 has 22s and a safety minimum of 21s, so at most 1s can move",
+    "tool: give_to and take_from must differ"
+   ],
+   "llm_latency_s": 65.09,
+   "llm_tokens": 3143,
+   "score_before": 68.45105124235982,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 68.45105124235982
+  },
+  {
+   "iteration": 19,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "G11 stage 0 has residual 1.1; G11 stage 1 has spare 0.",
+   "invalid_attempts": 3,
+   "errors": [
+    "tool: give_to and take_from must differ",
+    "tool: G11 only has stages 0 to 1",
+    "repeat"
+   ],
+   "llm_latency_s": 65.57,
+   "llm_tokens": 3128,
+   "score_before": 68.45105124235982,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 68.45105124235982
+  },
+  {
+   "iteration": 20,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "G11 stage 0 has residual 1.1; stage 2 has spare 30.",
+   "invalid_attempts": 3,
+   "errors": [
+    "tool: G11 only has stages 0 to 1",
+    "tool: G11 stage 1 has 22s and a safety minimum of 21s, so at most 1s can move",
+    "tool: G11 only has stages 0 to 1"
+   ],
+   "llm_latency_s": 64.38,
+   "llm_tokens": 3143,
+   "score_before": 68.45105124235982,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 68.45105124235982
+  },
+  {
+   "iteration": 21,
+   "source": "llama",
+   "action": "shift_green(G11,give_to=1,take_from=0,1s)",
+   "diagnosis": "G11 stage 1 has low green; try giving 1s.",
+   "invalid_attempts": 2,
+   "errors": [
+    "tool: G11 only has stages 0 to 1",
+    "tool: G11 stage 1 has 22s and a safety minimum of 21s, so at most 1s can move"
+   ],
+   "llm_latency_s": 63.49,
+   "llm_tokens": 3138,
+   "score_before": 68.45105124235982,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 68.58276495758282,
+   "mean_delay": 68.58276495758282,
+   "worst_origin": 86.9055979041506,
+   "spillback": 0.0,
+   "cycle": 75
+  },
+  {
+   "iteration": 22,
+   "source": "llama",
+   "action": "shift_green(G11,give_to=1,take_from=0,3s)",
+   "diagnosis": "G11 stage 0 has residual 1.1; stage 1 has spare 17.",
+   "invalid_attempts": 0,
+   "errors": [],
+   "llm_latency_s": 36.26,
+   "llm_tokens": 1039,
+   "score_before": 68.45105124235982,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 68.67947358585306,
+   "mean_delay": 68.67947358585306,
+   "worst_origin": 86.94834396733867,
+   "spillback": 0.0,
+   "cycle": 75
+  },
+  {
+   "iteration": 23,
+   "source": "llama",
+   "action": "shift_green(G11,give_to=1,take_from=0,2s)",
+   "diagnosis": "G11 stage 0 has residual 1.1; stage 1 has spare 1.",
+   "invalid_attempts": 2,
+   "errors": [
+    "tool: G11 stage 1 has 22s and a safety minimum of 21s, so at most 1s can move",
+    "tool: G11 only has stages 0 to 1"
+   ],
+   "llm_latency_s": 66.52,
+   "llm_tokens": 3227,
+   "score_before": 68.45105124235982,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 68.46299020189853,
+   "mean_delay": 68.46299020189853,
+   "worst_origin": 87.00660062754989,
+   "spillback": 0.0,
+   "cycle": 75
+  },
+  {
+   "iteration": 24,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "G11 stage 0 has residual 1.1; stage 1 has spare 15.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "tool: order must be a permutation of 0..1, got [2, 0, 1]",
+    "repeat"
+   ],
+   "llm_latency_s": 66.38,
+   "llm_tokens": 3272,
+   "score_before": 68.45105124235982,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 68.45105124235982
+  }
+ ]
+}

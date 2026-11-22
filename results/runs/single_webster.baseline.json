@@ -1,0 +1,30 @@
+{
+  "name": "webster",
+  "tls": {
+    "C": {
+      "id": "C",
+      "stages": [
+        {
+          "state": "rrrGGGgrrrGGGg",
+          "green": 62
+        },
+        {
+          "state": "rrrrrrGrrrrrrG",
+          "green": 19
+        },
+        {
+          "state": "GGgrrrrGGgrrrr",
+          "green": 41
+        },
+        {
+          "state": "rrGrrrrrrGrrrr",
+          "green": 12
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    }
+  },
+  "actuated": false
+}

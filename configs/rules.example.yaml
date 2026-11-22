@@ -1,0 +1,33 @@
+# Example user rules. Pass with: python -m signal_agent --config configs/rules.example.yaml optimize ...
+# Every value shown here is the default. Delete any line you do not need to change.
+rules:
+  min_green_through: 10   # s, before pedestrian requirements
+  min_green_left: 5       # s, protected-left stages
+  max_green: 90           # s
+  min_cycle: 50           # s
+  max_cycle: 150          # s
+  yellow: 3               # s
+  all_red: 1              # s
+  ped_walk: 7.0           # s, WALK interval
+  ped_speed: 1.07         # m/s, clearance speed (3.5 ft/s)
+  lane_width: 3.2         # m, for crossing distance
+  common_cycle: true      # all signals share one cycle so offsets stay meaningful
+
+objective:
+  worst_origin: 0.0       # weight on (slowest origin delay - mean delay); see the pilot results
+  teleport_per_100: 5.0   # seconds added per teleport per 100 vehicles
+  spillback: 0.5          # seconds added per percentage point of near-spillback
+  unfinished_per_100: 1.0 # seconds added per unfinished trip per 100 vehicles
+
+gate:
+  min_improvement: 0.1    # s, smallest objective gain worth accepting
+  max_spillback_rise: 1.0 # percentage points
+  max_worst_origin_rise: 0.10  # fraction
+  max_teleport_rise: 0.0
+
+llm:
+  model: llama3:8b
+  host: http://localhost:11434
+  temperature: 0.2
+
+workers: 6                # parallel SUMO processes

@@ -10,3 +10,6 @@ results/custom/
 node_modules/
 presentation/media/
 presentation/data/replay_*.json
+
+# Office lock files
+~$*

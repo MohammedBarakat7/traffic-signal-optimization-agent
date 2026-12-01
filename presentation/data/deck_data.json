@@ -4769,6 +4769,58 @@
    }
   ]
  },
+ "models": {
+  "Llama 3 8B": {
+   "delay": {
+    "single": 36.05089963490093,
+    "corridor": 65.75739119834789,
+    "grid": 68.5524785258792
+   },
+   "accepted": 18,
+   "no_action": 19,
+   "trials": 72,
+   "feasible": 68.42105263157895,
+   "figures": 53.92857142857143,
+   "needy": 88.7218045112782,
+   "hardware": "laptop CPU"
+  },
+  "Qwen3 8B": {
+   "delay": {
+    "single": 47.93105494275604,
+    "corridor": 76.06504063777413,
+    "grid": 74.09572659761645
+   },
+   "accepted": 3,
+   "no_action": 45,
+   "trials": 72,
+   "feasible": 98.83040935672514,
+   "figures": 98.24561403508773,
+   "needy": 81.87134502923976,
+   "hardware": "eagle GPU"
+  },
+  "Qwen3.5 9B": {
+   "delay": {
+    "single": 44.197852241136076,
+    "corridor": 78.85710799825134,
+    "grid": 73.9945084411313
+   },
+   "accepted": 7,
+   "no_action": 13,
+   "trials": 72,
+   "feasible": 90.1639344262295,
+   "figures": 78.0,
+   "needy": 78.68852459016394,
+   "hardware": "eagle GPU"
+  }
+ },
+ "modelsRules": {
+  "single": 44.68817636059731,
+  "corridor": 56.260364304438006,
+  "grid": 64.05918869628032
+ },
+ "modelsTitle": "Llama 3 beat both Qwen models on every network",
+ "modelsTakeaway": "Both Qwen models read the telemetry table more accurately than Llama 3, yet kept far fewer changes: they mostly re-proposed moves the simulator had already rejected. Reading the numbers right did not mean deciding well. Even Llama 3's worst repeat run beat them on every network.",
+ "modelsNotes": "To show the result is not specific to Llama 3, we swapped in Qwen3 8B and Qwen3.5 9B, running on a GPU server, eagle. Everything else was identical: networks, prompt, tools, budget, safety checks and the 20 held-out seeds, with no rule fallback and the same model seed as Llama's first run. Llama 3 was best on every network, and its worst repeat run still beat both Qwens. Most Qwen refusals were repeats of moves already rejected. One run per Qwen model, so treat the gap as indicative. The rules still beat every model on the corridor and grid.",
  "verification": {
   "single": {
    "file": "results/signal_plans/single.add.xml",

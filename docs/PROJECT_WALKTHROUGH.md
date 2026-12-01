@@ -164,7 +164,7 @@ This also corrected our own story. Trial 20 of the first run reordered the stage
 
 ### Step 18: Audit the model's reasoning
 
-**What we did.** We checked recorded Llama 3 replies against the exact table each one saw. Our first audit scored 99.8%, but it only checked that a number appeared *somewhere* in the prompt. A stricter check of each "stage N has residual X" claim against that exact row gave **47%** per figure, and in only **19%** of replies were all figures correct. We confirmed this by hand. One reply claimed a residual of 6.9 where the table said 0.1.
+**What we did.** We checked all 798 recorded Llama 3 replies, from the pilots, final runs and repeat runs, against the exact table each one saw. Our first audit scored nearly 100%, but it only checked that a number appeared *somewhere* in the prompt. A stricter check of each "stage N has residual X" claim against that exact row gave **53%** per figure, and in only **25%** of replies were all figures correct. We confirmed this by hand. One reply claimed a residual of 6.9 where the table said 0.1.
 
 **Why.** This is one of the most important findings. The model's explanations read well and are often wrong, and yet its moves can still help, because every move gets tested. So a model's reasoning can't count as evidence. It also shows why our own checks needed checking.
 
@@ -188,7 +188,7 @@ This also corrected our own story. Trial 20 of the first run reordered the stage
 2. **Design out failures where you can.** Not being able to express an unsafe plan beats trying to catch one.
 3. **Treat model explanations as unverified.** Test what it does, not what it says.
 4. **Use real controls, and repeat runs.** Together they showed that Llama's value depends on the problem, that its best result was partly luck, and that much of the gain belongs to the loop.
-5. **Be most suspicious of good news.** The 3-seed live result, the 99.8% audit and the 17.3% grid gain all shrank under scrutiny.
+5. **Be most suspicious of good news.** The 3-seed live result, the near-perfect first audit and the 17.3% grid gain all shrank under scrutiny.
 
 ## Where to find everything
 

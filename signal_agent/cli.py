@@ -76,6 +76,8 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--no-llm", action="store_true")
     sub.add_parser("replicates", help="repeat Llama 3 alone with other model seeds")
     sub.add_parser("online-extended", help="test live Llama 3 on more seeds, including normal traffic")
+    p = sub.add_parser("models", help="run other LLMs in Llama 3's place, for comparison")
+    p.add_argument("--models", nargs="+", default=None, help="Ollama model names, e.g. qwen3:8b")
     sub.add_parser("report", help="build figures and the final report")
     sub.add_parser("verify", help="replay exported .add.xml files with plain SUMO and check the results")
     p = sub.add_parser("all", help="run every step in order")
@@ -103,6 +105,8 @@ def main(argv: list[str] | None = None) -> None:
         ex.run_online_extended(settings)
     if args.command == "replicates" or (args.command == "all" and not args.no_llm):
         ex.run_replicates(settings)
+    if args.command == "models":
+        ex.run_model_comparison(settings, tuple(args.models) if args.models else ex.COMPARISON_MODELS)
     if args.command in ("verify", "all"):
         from .verify import verify_exports
 

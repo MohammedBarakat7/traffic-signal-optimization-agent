@@ -1,0 +1,479 @@
+{
+ "summary": {
+  "scenario": "single",
+  "policy": "llama_pure",
+  "start_score": 64.37,
+  "best_score": 47.85,
+  "gain_pct": 25.67,
+  "trials": 24,
+  "accepted": 1,
+  "invalid_attempts": 62,
+  "llm_trials": 24,
+  "llm_accepted": 1,
+  "no_action": 20,
+  "gain_by_source": {
+   "llama": 16.52
+  },
+  "fallbacks": 0,
+  "llm_latency_s": 62.6,
+  "sim_runs": 15,
+  "stopped": "budget"
+ },
+ "best_metrics": {
+  "vehicles": 2849.4,
+  "completed": 2849.4,
+  "unfinished": 0.0,
+  "mean_delay": 47.83886469070056,
+  "p95_delay": 145.77189999999996,
+  "mean_wait": 31.784352481453276,
+  "mean_travel": 105.629316650794,
+  "co2_kg": 596.0361845939999,
+  "fuel_kg": 193.228211792,
+  "teleports": 0.0,
+  "collisions": 0.0,
+  "insertion_backlog": 0.0,
+  "mean_queue": 19.587555555555554,
+  "max_queue": 67.8,
+  "spillback_pct": 0.026666666666666665,
+  "idle_co2_kg": 137.8306584552858,
+  "throughput": 2849.4,
+  "worst_origin_delay": 87.92075541495036
+ },
+ "history": [
+  {
+   "iteration": 1,
+   "source": "llama",
+   "action": "shift_green(C,give_to=0,take_from=2,5s)",
+   "diagnosis": "Signal C stage 0 has residual 12; stage 2 has spare 13.",
+   "invalid_attempts": 0,
+   "errors": [],
+   "llm_latency_s": 6.7,
+   "llm_tokens": 864,
+   "score_before": 64.37428438774334,
+   "accepted": true,
+   "reason": "accepted",
+   "score": 47.852198024033896,
+   "mean_delay": 47.83886469070056,
+   "worst_origin": 87.92075541495036,
+   "spillback": 0.026666666666666665,
+   "cycle": 90
+  },
+  {
+   "iteration": 2,
+   "source": "llama",
+   "action": "shift_green(C,give_to=2,take_from=0,6s)",
+   "diagnosis": "Signal C stage 2 needs green; spare 8 from stage 0.",
+   "invalid_attempts": 0,
+   "errors": [],
+   "llm_latency_s": 0.94,
+   "llm_tokens": 888,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 72.31105146884477,
+   "mean_delay": 72.3054959132892,
+   "worst_origin": 120.26850034344083,
+   "spillback": 0.011111111111111112,
+   "cycle": 90
+  },
+  {
+   "iteration": 3,
+   "source": "llama",
+   "action": "shift_green(C,give_to=2,take_from=0,8s)",
+   "diagnosis": "Signal C stage 2 needs green; stage 0 has spare 24.",
+   "invalid_attempts": 2,
+   "errors": [
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.57,
+   "llm_tokens": 2848,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 105.80913184191527,
+   "mean_delay": 105.68357628635974,
+   "worst_origin": 197.3896158585549,
+   "spillback": 0.2511111111111111,
+   "cycle": 90
+  },
+  {
+   "iteration": 4,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal C stage 2 needs green; stage 0 has spare 24.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.6,
+   "llm_tokens": 2956,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 47.852198024033896
+  },
+  {
+   "iteration": 5,
+   "source": "llama",
+   "action": "shift_green(C,give_to=2,take_from=0,5s)",
+   "diagnosis": "Signal C stage 2 needs green; stage 0 has spare 24.",
+   "invalid_attempts": 0,
+   "errors": [],
+   "llm_latency_s": 0.93,
+   "llm_tokens": 982,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 64.37428438774334,
+   "mean_delay": 64.36317327663222,
+   "worst_origin": 101.18270981760699,
+   "spillback": 0.02222222222222222,
+   "cycle": 90
+  },
+  {
+   "iteration": 6,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal C stage 2 needs green; stage 0 has spare 24.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.57,
+   "llm_tokens": 3127,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 47.852198024033896
+  },
+  {
+   "iteration": 7,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal C stage 2 needs green; stage 0 has spare 24.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.61,
+   "llm_tokens": 3097,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 47.852198024033896
+  },
+  {
+   "iteration": 8,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal C stage 2 needs green, take from stage 0 with spare 24.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.67,
+   "llm_tokens": 3060,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 47.852198024033896
+  },
+  {
+   "iteration": 9,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal C stage 2 needs green; stage 0 has spare 24.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.67,
+   "llm_tokens": 3016,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 47.852198024033896
+  },
+  {
+   "iteration": 10,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal C stage 2 needs green; stage 0 has spare 24.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.6,
+   "llm_tokens": 3019,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 47.852198024033896
+  },
+  {
+   "iteration": 11,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal C stage 2 needs green; stage 0 has spare 24.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.57,
+   "llm_tokens": 2979,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 47.852198024033896
+  },
+  {
+   "iteration": 12,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal C stage 2 needs green; stage 0 has spare 24.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.5,
+   "llm_tokens": 2977,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 47.852198024033896
+  },
+  {
+   "iteration": 13,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal C stage 2 needs green; stage 0 has spare 24.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.57,
+   "llm_tokens": 2977,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 47.852198024033896
+  },
+  {
+   "iteration": 14,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal C stage 2 needs green; stage 0 has spare 24.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.52,
+   "llm_tokens": 2977,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 47.852198024033896
+  },
+  {
+   "iteration": 15,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal C stage 2 needs green; stage 0 has spare 24.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.53,
+   "llm_tokens": 2977,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 47.852198024033896
+  },
+  {
+   "iteration": 16,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal C stage 2 needs green; stage 0 has spare 24.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.57,
+   "llm_tokens": 2977,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 47.852198024033896
+  },
+  {
+   "iteration": 17,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal C stage 2 needs green; stage 0 has spare 24.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.55,
+   "llm_tokens": 2979,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 47.852198024033896
+  },
+  {
+   "iteration": 18,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal C stage 2 needs green; stage 0 has spare 24.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.47,
+   "llm_tokens": 2977,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 47.852198024033896
+  },
+  {
+   "iteration": 19,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal C stage 2 needs green; stage 0 has spare 24.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.57,
+   "llm_tokens": 2979,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 47.852198024033896
+  },
+  {
+   "iteration": 20,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal C stage 2 needs green; stage 0 has spare 24.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.61,
+   "llm_tokens": 2979,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 47.852198024033896
+  },
+  {
+   "iteration": 21,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal C stage 2 needs green; stage 0 has spare 24.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.57,
+   "llm_tokens": 2979,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 47.852198024033896
+  },
+  {
+   "iteration": 22,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal C stage 2 needs green; stage 0 has spare 24.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.6,
+   "llm_tokens": 2979,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 47.852198024033896
+  },
+  {
+   "iteration": 23,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal C stage 2 needs green; stage 0 has spare 24.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.56,
+   "llm_tokens": 2977,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 47.852198024033896
+  },
+  {
+   "iteration": 24,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal C stage 2 needs green; stage 0 has spare 24.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.54,
+   "llm_tokens": 2979,
+   "score_before": 47.852198024033896,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 47.852198024033896
+  }
+ ]
+}

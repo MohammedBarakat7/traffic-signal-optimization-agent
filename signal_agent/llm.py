@@ -61,6 +61,8 @@ class OllamaClient:
         }
         if schema is not None:
             body["format"] = schema
+        if cfg.think is not None:
+            body["think"] = cfg.think
         started = time.time()
         try:
             response = requests.post(f"{cfg.host}/api/chat", json=body, timeout=cfg.timeout_s)

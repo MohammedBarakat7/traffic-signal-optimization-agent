@@ -189,6 +189,52 @@ def main():
     deck["balance"] = read(RESULTS / "pilot" / "balance.json")
     deck["sensitivity"] = read(RESULTS / "holdout" / "corridor_start_sensitivity.json")
     deck["replicates"] = read(RESULTS / "replicates" / "summary.json")
+    models = read(RESULTS / "models" / "summary.json")
+    if models:
+        from signal_agent.report import audit_transcripts
+
+        # Llama 3's first run used model seed 0, like the comparison runs, so it is the fair counterpart.
+        llama = {}
+        for n in NAMES:
+            run = read(RESULTS / "runs" / f"{n}_llama_pure.run.json")["summary"]
+            llama[n] = {"holdout_delay": deck["scenarios"][n]["plans"]["llama_pure"]["metrics"]["mean_delay"], "accepted": run["accepted"], "no_action": run["no_action"]}
+        entries = {"Llama 3 8B": (llama, [RESULTS / "llm_transcripts" / f"{n}_llama_pure.jsonl" for n in NAMES], "laptop CPU")}
+        names = {"qwen3:8b": "Qwen3 8B", "qwen3.5:9b": "Qwen3.5 9B"}
+        for model, per_net in models.items():
+            folder = RESULTS / "models" / model.replace(":", "_")
+            entries[names.get(model, model)] = (per_net, [folder / f"{n}.jsonl" for n in NAMES if n in per_net], "eagle GPU")
+        deck["models"] = {}
+        for label, (per_net, files, hardware) in entries.items():
+            audit = audit_transcripts([f for f in files if f.exists()])
+            deck["models"][label] = {
+                "delay": {n: per_net[n]["holdout_delay"] for n in NAMES if n in per_net},
+                "accepted": sum(per_net[n]["accepted"] for n in NAMES if n in per_net),
+                "no_action": sum(per_net[n]["no_action"] for n in NAMES if n in per_net),
+                "trials": 24 * sum(1 for n in NAMES if n in per_net),
+                "feasible": audit["feasible"][0] if audit else None,
+                "figures": audit["figures"][0] if audit else None,
+                "needy": audit["needy_receiver"][0] if audit else None,
+                "hardware": hardware,
+            }
+        deck["modelsRules"] = {n: deck["scenarios"][n]["plans"]["rule"]["metrics"]["mean_delay"] for n in NAMES}
+        # The slide claims even Llama 3's worst repeat run beat every other model, so check it here.
+        worst_llama = {n: max([llama[n]["holdout_delay"]] + [r["holdout_delay"] for r in deck["replicates"][n]]) for n in NAMES}
+        others = [label for label in deck["models"] if label != "Llama 3 8B"]
+        assert all(deck["models"][o]["delay"][n] > worst_llama[n] for o in others for n in NAMES), "model slide claim no longer holds"
+        q8 = deck["models"].get("Qwen3 8B")
+        deck["modelsTitle"] = "Llama 3 beat both Qwen models on every network"
+        assert all(deck["models"][o]["figures"] > deck["models"]["Llama 3 8B"]["figures"] for o in others), "model slide claim no longer holds"
+        deck["modelsTakeaway"] = (
+            "Both Qwen models read the telemetry table more accurately than Llama 3, yet kept far fewer changes: "
+            "they mostly re-proposed moves the simulator had already rejected. Reading the numbers right did not mean deciding well. "
+            "Even Llama 3's worst repeat run beat them on every network."
+        )
+        deck["modelsNotes"] = (
+            "To show the result is not specific to Llama 3, we swapped in Qwen3 8B and Qwen3.5 9B, running on a GPU server, eagle. "
+            "Everything else was identical: networks, prompt, tools, budget, safety checks and the 20 held-out seeds, with no rule fallback and the same model seed as Llama's first run. "
+            "Llama 3 was best on every network, and its worst repeat run still beat both Qwens. Most Qwen refusals were repeats of moves already rejected. "
+            "One run per Qwen model, so treat the gap as indicative. The rules still beat every model on the corridor and grid."
+        )
     deck["verification"] = read(RESULTS / "signal_plans" / "verification.json")
     deck["quality"] = llm_quality(RESULTS)
     deck["exchange"] = phase_order_exchange()

@@ -1,0 +1,5 @@
+# Send model calls to Ollama on the GPU machine "eagle" through an SSH tunnel:
+#   ssh -N -L 11471:127.0.0.1:11471 eagle
+# Simulations still run locally. Use with: python -m signal_agent --config configs/eagle.yaml models
+llm:
+  host: http://localhost:11471

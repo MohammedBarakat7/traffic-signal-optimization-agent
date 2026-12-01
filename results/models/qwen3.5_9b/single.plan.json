@@ -1,0 +1,30 @@
+{
+  "name": "single_llama_pure",
+  "tls": {
+    "C": {
+      "id": "C",
+      "stages": [
+        {
+          "state": "rrrGGGgrrrGGGg",
+          "green": 37
+        },
+        {
+          "state": "rrrrrrGrrrrrrG",
+          "green": 5
+        },
+        {
+          "state": "GGgrrrrGGgrrrr",
+          "green": 27
+        },
+        {
+          "state": "rrGrrrrrrGrrrr",
+          "green": 5
+        }
+      ],
+      "offset": 0,
+      "yellow": 3,
+      "all_red": 1
+    }
+  },
+  "actuated": false
+}

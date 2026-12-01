@@ -479,7 +479,7 @@ async function build() {
   {
     const q = D.quality;
     const s = content("Checking the model's work", "Llama 3's explanations are often wrong, so the simulator decides",
-      "We audited all recorded exchanges against the exact table the model was shown. The format is reliable because the grammar forces it. Choosing the right stage is usually right. But it asks for more green than a stage can spare about half the time, and when it quotes figures, fewer than half match the right row. In one reply it wrote that a stage had a residual of 6.9 when the table said 0.1. Its explanation cannot be used as evidence. Only the simulator's result can.");
+      `We audited all ${D.quality.exchanges} recorded exchanges against the exact table the model was shown. The format is reliable because the grammar forces it. Choosing the right stage is usually right. But it asks for more green than a stage can spare in ${f0(100 - D.quality.feasible[0])}% of shift requests, only ${f0(D.quality.figures[0])}% of the figures it quotes match the right row, and only ${f0(D.quality.grounded[0])}% of replies get every figure right. In one reply it wrote that a stage had a residual of 6.9 when the table said 0.1. Its explanation cannot be used as evidence. Only the simulator's result can.`);
     const rows = [
       ["Valid, parseable tool call", q.parsed], ["Targets a signal it was shown", q.known_signal], ["Gives green to the worst-residual stage", q.needy_receiver],
       ["Requests no more than the spare time", q.feasible], ["Each figure quoted matches the right row", q.figures], ["Every figure in the reply is correct", q.grounded],
@@ -556,7 +556,7 @@ async function build() {
       ["Fallbacks hiding the model", "Rules silently rescued up to 11 of 24 trials. We added a no-fallback mode to see Llama 3 alone.", HEX.llama, "FaEyeSlash"],
       ["A gate that could drift", "Small allowed rises added up, and the slowest origin got worse on all 20 grid seeds. We added a check against the original plan.", HEX.amber, "FaChartLine"],
       ["Live changes broke the clock", "A timing bug shifted each signal's offset, wrecking coordination. Our test had missed it. Now tested in every phase of the cycle.", HEX.red, "FaClock"],
-      ["An audit that was too kind", "Our first accuracy check scored 99.8%. Comparing against the exact table row gave 47%. We checked failures by hand.", HEX.llama, "FaSearch"],
+      ["An audit that was too kind", `Our first accuracy check scored nearly 100%. Comparing each figure with the exact table row gave ${f0(D.quality.figures[0])}%. We checked failures by hand.`, HEX.llama, "FaSearch"],
     ];
     for (let i = 0; i < items.length; i++) {
       const x = 0.6 + (i % 3) * 4.13, y = 1.5 + Math.floor(i / 3) * 2.68;
@@ -657,6 +657,28 @@ async function build() {
       return [{ text: name + (sel ? " (selected)" : ""), options: { bold: sel, color: sel ? HEX.green : HEX.ink } }, ...[f1(x.mean_delay), f1(x.p95_delay), f1(x.worst_origin_delay), f1(x.mean_queue), f0(x.co2_kg), f0(x.idle_co2_kg), f0(x.throughput), f1(x.teleports), p.cycle ? String(p.cycle) : "varies"].map((t) => ({ text: t, options: o }))];
     });
     s.addTable([heads.map((h, i) => th(h, { align: i ? "right" : "left", fontSize: 13 })), ...rows], tableOpts({ x: 0.6, y: 1.5, w: 12.15, colW: [3.25, 0.95, 1.05, 1.1, 0.95, 0.9, 1.0, 0.9, 1.0, 1.05], rowH: 0.52, fontSize: 14, fill: { color: HEX.panel } }));
+  }
+
+  // ===== 20b. Other models =====
+  if (D.models) {
+    const labels = Object.keys(D.models);
+    const s = content("Appendix", D.modelsTitle || "We also tested two Qwen models in Llama 3's place",
+      D.modelsNotes || "Same networks, prompt, tools, budget, safety checks and held-out seeds. Each model ran alone with no rule fallback, one run each, like Llama 3's first run.");
+    const series = labels.map((label) => ({ name: label, labels: NAMES.map((n) => LABEL[n]), values: NAMES.map((n) => Number((D.models[label].delay[n] || 0).toFixed(1))) }));
+    series.push({ name: "Rule heuristics", labels: NAMES.map((n) => LABEL[n]), values: NAMES.map((n) => Number(D.modelsRules[n].toFixed(1))) });
+    s.addChart(pres.charts.BAR, series, Object.assign(chartBase(), {
+      x: 0.5, y: 1.42, w: 7.7, h: 5.35, barDir: "col", barGrouping: "clustered", chartColors: [HEX.llama, HEX.blue, HEX.amber, HEX.grey], showValue: true, dataLabelFormatCode: "0.0", dataLabelPosition: "outEnd", dataLabelFontSize: 11,
+      showLegend: true, legendPos: "b", showTitle: true, title: "Mean delay in seconds, 20 held-out seeds (lower is better)", valAxisHidden: true, valGridLine: { style: "none" }, valAxisMinVal: 0, barGapWidthPct: 40,
+    }));
+    const pctCell = (v) => ({ text: v == null ? "n/a" : `${v.toFixed(0)}%`, options: { align: "right" } });
+    const rows = labels.map((label) => {
+      const x = D.models[label];
+      return [{ text: label, options: { bold: true } }, { text: `${x.accepted}/${x.trials}`, options: { align: "right" } }, pctCell(x.figures)];
+    });
+    s.addTable([[th("Model"), th("Moves kept", { align: "right" }), th("Figures read right", { align: "right" })], ...rows],
+      tableOpts({ x: 8.4, y: 1.5, w: 4.35, colW: [1.65, 1.25, 1.45], rowH: 0.48, fontSize: 14, fill: { color: HEX.panel } }));
+    text(s, D.modelsTakeaway || "", { x: 8.4, y: 3.65, w: 4.35, h: 2.35, fontSize: 15 });
+    text(s, "One run per Qwen model. Llama 3 ran on a laptop CPU and the Qwen models on a GPU server. The test itself was identical.", { x: 8.4, y: 6.1, w: 4.35, h: 0.65, fontSize: 11.5, color: C.text2 });
   }
 
   const out = path.join(__dirname, "deck_base.pptx");

@@ -83,6 +83,7 @@ class LLMConfig(BaseModel):
     num_ctx: int = 2048
     timeout_s: float = 600.0
     max_retries: int = 2
+    think: bool | None = None  # False turns off step-by-step thinking in models that have it, such as Qwen3
 
 
 class Settings(BaseModel):

@@ -421,6 +421,58 @@ def run_stress(settings: Settings, include_llm: bool = True) -> None:
             log.info("stress %s/%s: %s", name, variant, {k: round(v["metrics"]["mean_delay"], 1) for k, v in out["plans"].items()})
 
 
+COMPARISON_MODELS = ("qwen3:8b", "qwen3.5:9b")
+
+
+def run_model_comparison(settings: Settings, models=COMPARISON_MODELS, scenarios=SCENARIOS) -> dict:
+    """Other models in Llama 3's place: same networks, prompt, tools, budget, gate and seeds.
+
+    Each runs alone, with no rule fallback, exactly like Llama 3's first run (model seed 0).
+    Transcripts stay out of results/llm_transcripts so the Llama 3 audit is unchanged.
+    """
+    from .report import audit_transcripts
+
+    paths = Paths(settings)
+    folder = paths.root / "models"
+    summary_path = folder / "summary.json"
+    summary = json.loads(summary_path.read_text(encoding="utf-8")) if summary_path.exists() else {}
+    for name in scenarios:
+        scenario = build_scenario(name, build_dir=settings.build_dir)
+        evaluator = Evaluator(scenario, settings.objective, settings.workers)
+        start, plans = warm_start(scenario, settings, evaluator)
+        for model in models:
+            tag = model.replace(":", "_")
+            llm = settings.llm.model_copy(update={"model": model, "think": False})
+            path = folder / tag / f"{name}.run.json"
+            transcript = folder / tag / f"{name}.jsonl"
+            run = _run_or_load(path, lambda llm=llm, transcript=transcript: optimize(
+                scenario, start, LlamaPolicy(OllamaClient(llm, transcript), llm, seed=0, use_fallback=False),
+                settings, FULL_BUDGET, evaluator, plans["default"],
+            ))
+            # A lost connection would look like the model giving no usable action, so discard such runs.
+            history = json.loads(path.read_text(encoding="utf-8"))["history"]
+            if any(e.startswith("llm_error") for h in history for e in h.get("errors", [])):
+                for leftover in (path, path.with_suffix("").with_suffix(".plan.json"), transcript):
+                    leftover.unlink(missing_ok=True)
+                raise RuntimeError(f"{model} on {name} hit a connection error; run discarded, rerun the command")
+            check = evaluator.evaluate(NetworkPlan.from_json(path.with_suffix("").with_suffix(".plan.json")), settings.seeds.holdout)
+            audit = audit_transcripts([transcript]) if transcript.exists() else None
+            summary.setdefault(model, {})[name] = {
+                "holdout_delay": check.metrics["mean_delay"],
+                "holdout_slowest_origin": check.metrics["worst_origin_delay"],
+                "train_score": run["best_score"],
+                "accepted": run["accepted"],
+                "no_action": run.get("no_action", 0),
+                "invalid_attempts": run["invalid_attempts"],
+                "llm_minutes": run["llm_latency_s"] / 60,
+                "audit": audit,
+            }
+            summary_path.parent.mkdir(parents=True, exist_ok=True)
+            summary_path.write_text(json.dumps(summary, indent=1), encoding="utf-8")
+            log.info("model comparison %s/%s: holdout delay %.1f", model, name, check.metrics["mean_delay"])
+    return summary
+
+
 ONLINE_EXTENDED_SEEDS = 6
 
 

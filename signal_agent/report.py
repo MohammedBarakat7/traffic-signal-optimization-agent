@@ -362,10 +362,14 @@ def audit_exchange(prompt: str, reply: str) -> dict:
 
 def llm_quality(root: Path) -> dict | None:
     """Audit every recorded plan-optimization exchange with Llama 3."""
+    files = [p for p in sorted((root / "llm_transcripts").glob("*.jsonl")) if not p.name.startswith("online_")]
+    return audit_transcripts(files)
+
+
+def audit_transcripts(files: list[Path]) -> dict | None:
+    """Audit model replies in the given transcript files against the prompts they answered."""
     audits, latency, tokens = [], [], []
-    for path in sorted((root / "llm_transcripts").glob("*.jsonl")):
-        if path.name.startswith("online_"):
-            continue
+    for path in files:
         with open(path, encoding="utf-8") as f:
             for line in f:
                 record = json.loads(line)

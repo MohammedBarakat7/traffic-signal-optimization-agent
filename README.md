@@ -55,6 +55,7 @@ Each step saves its output and skips itself if the output exists, so a run can b
 | `python -m signal_agent stress` | Demand errors, a traffic surge, a blocked lane |
 | `python -m signal_agent online-extended` | Live Llama 3 re-timing on paired seeds |
 | `python -m signal_agent replicates` | Repeat Llama 3 alone with other model seeds |
+| `python -m signal_agent --config configs/eagle.yaml models` | Run Qwen3 8B and Qwen3.5 9B in Llama 3's place, through an SSH tunnel to a GPU machine |
 | `python -m signal_agent verify` | Replay exported files with plain SUMO |
 | `python -m signal_agent report` | Build figures and the report |
 | `python -m signal_agent all` | All of the above, in order |

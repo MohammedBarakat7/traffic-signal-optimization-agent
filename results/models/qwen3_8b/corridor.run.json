@@ -1,0 +1,484 @@
+{
+ "summary": {
+  "scenario": "corridor",
+  "policy": "llama_pure",
+  "start_score": 86.75,
+  "best_score": 78.85,
+  "gain_pct": 9.1,
+  "trials": 24,
+  "accepted": 1,
+  "invalid_attempts": 49,
+  "llm_trials": 24,
+  "llm_accepted": 1,
+  "no_action": 15,
+  "gain_by_source": {
+   "llama": 7.89
+  },
+  "fallbacks": 0,
+  "llm_latency_s": 53.9,
+  "sim_runs": 45,
+  "stopped": "budget"
+ },
+ "best_metrics": {
+  "vehicles": 3347.8,
+  "completed": 3347.8,
+  "unfinished": 0.0,
+  "mean_delay": 78.84337379244008,
+  "p95_delay": 150.75999999999996,
+  "mean_wait": 59.65784622496832,
+  "mean_travel": 165.03381385666142,
+  "co2_kg": 1084.458617228,
+  "fuel_kg": 351.569674768,
+  "teleports": 0.0,
+  "collisions": 0.0,
+  "insertion_backlog": 0.0,
+  "mean_queue": 43.74977777777778,
+  "max_queue": 143.6,
+  "spillback_pct": 0.021666666666666667,
+  "idle_co2_kg": 303.89807716247617,
+  "throughput": 3347.8,
+  "worst_origin_delay": 129.5574647107956
+ },
+ "history": [
+  {
+   "iteration": 1,
+   "source": "llama",
+   "action": "shift_green(A,give_to=1,take_from=0,3s)",
+   "diagnosis": "Signal A stage 1 needs green; Signal A stage 2 has spare 0.",
+   "invalid_attempts": 1,
+   "errors": [
+    "tool: A stage 2 has 21s and a safety minimum of 21s, so at most 0s can move"
+   ],
+   "llm_latency_s": 1.84,
+   "llm_tokens": 2117,
+   "score_before": 86.74909087737649,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 88.04841709349114,
+   "mean_delay": 88.00147264904669,
+   "worst_origin": 177.06342831950585,
+   "spillback": 0.09388888888888888,
+   "cycle": 150
+  },
+  {
+   "iteration": 2,
+   "source": "llama",
+   "action": "shift_green(A,give_to=1,take_from=0,5s)",
+   "diagnosis": "Signal A stage 1 needs green; take from stage 0 with spare 62.",
+   "invalid_attempts": 0,
+   "errors": [],
+   "llm_latency_s": 1.09,
+   "llm_tokens": 1076,
+   "score_before": 86.74909087737649,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 89.07921381734795,
+   "mean_delay": 89.03310270623683,
+   "worst_origin": 178.06599182629137,
+   "spillback": 0.09222222222222222,
+   "cycle": 150
+  },
+  {
+   "iteration": 3,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal A stage 1 needs green; stage 0 has spare 57.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "tool: give_to and take_from must differ",
+    "repeat"
+   ],
+   "llm_latency_s": 2.75,
+   "llm_tokens": 3389,
+   "score_before": 86.74909087737649,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 86.74909087737649
+  },
+  {
+   "iteration": 4,
+   "source": "llama",
+   "action": "shift_green(D,give_to=1,take_from=2,4s)",
+   "diagnosis": "Signal D stage 1 needs green; spare in D stage 2 is 9.",
+   "invalid_attempts": 1,
+   "errors": [
+    "repeat"
+   ],
+   "llm_latency_s": 2.0,
+   "llm_tokens": 2301,
+   "score_before": 86.74909087737649,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 92.25240031848314,
+   "mean_delay": 92.17934476292758,
+   "worst_origin": 215.73856633882616,
+   "spillback": 0.14611111111111114,
+   "cycle": 150
+  },
+  {
+   "iteration": 5,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal D stage 1 needs green; stage 2 has spare 9.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.71,
+   "llm_tokens": 3571,
+   "score_before": 86.74909087737649,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 86.74909087737649
+  },
+  {
+   "iteration": 6,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal A stage 1 needs green; stage 0 has spare 62.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "tool: A stage 2 has 21s and a safety minimum of 21s, so at most 0s can move",
+    "repeat"
+   ],
+   "llm_latency_s": 2.71,
+   "llm_tokens": 3641,
+   "score_before": 86.74909087737649,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 86.74909087737649
+  },
+  {
+   "iteration": 7,
+   "source": "llama",
+   "action": "shift_green(A,give_to=1,take_from=0,4s)",
+   "diagnosis": "Signal A stage 1 needs green; spare from stage 0.",
+   "invalid_attempts": 1,
+   "errors": [
+    "repeat"
+   ],
+   "llm_latency_s": 1.97,
+   "llm_tokens": 2387,
+   "score_before": 86.74909087737649,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 89.38374639648416,
+   "mean_delay": 89.33374639648414,
+   "worst_origin": 182.60009647193613,
+   "spillback": 0.1,
+   "cycle": 150
+  },
+  {
+   "iteration": 8,
+   "source": "llama",
+   "action": "set_cycle(135)",
+   "diagnosis": "Signal A stage 1 needs green; stage 2 has spare 0.",
+   "invalid_attempts": 0,
+   "errors": [],
+   "llm_latency_s": 0.94,
+   "llm_tokens": 1156,
+   "score_before": 86.74909087737649,
+   "accepted": true,
+   "reason": "accepted",
+   "score": 78.85420712577341,
+   "mean_delay": 78.84337379244008,
+   "worst_origin": 129.5574647107956,
+   "spillback": 0.021666666666666667,
+   "cycle": 135
+  },
+  {
+   "iteration": 9,
+   "source": "llama",
+   "action": "shift_green(D,give_to=1,take_from=2,3s)",
+   "diagnosis": "Signal D stage 1 needs green; spare from D stage 2.",
+   "invalid_attempts": 0,
+   "errors": [],
+   "llm_latency_s": 1.13,
+   "llm_tokens": 1155,
+   "score_before": 78.85420712577341,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 83.50196798302161,
+   "mean_delay": 83.46502353857716,
+   "worst_origin": 179.18718278857895,
+   "spillback": 0.07388888888888889,
+   "cycle": 135
+  },
+  {
+   "iteration": 10,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal D stage 1 needs green; stage 2 has spare 6.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.82,
+   "llm_tokens": 3547,
+   "score_before": 78.85420712577341,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 78.85420712577341
+  },
+  {
+   "iteration": 11,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal D stage 1 needs green; spare in stage 2 is 6.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.7,
+   "llm_tokens": 3548,
+   "score_before": 78.85420712577341,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 78.85420712577341
+  },
+  {
+   "iteration": 12,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal D stage 1 needs green; spare in stage 2 is 6.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.65,
+   "llm_tokens": 3546,
+   "score_before": 78.85420712577341,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 78.85420712577341
+  },
+  {
+   "iteration": 13,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal D stage 1 needs green; spare from stage 2.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.61,
+   "llm_tokens": 3504,
+   "score_before": 78.85420712577341,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 78.85420712577341
+  },
+  {
+   "iteration": 14,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal D stage 1 needs green; stage 2 has spare 6.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.75,
+   "llm_tokens": 3508,
+   "score_before": 78.85420712577341,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 78.85420712577341
+  },
+  {
+   "iteration": 15,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal D stage 1 needs green; stage 2 has spare 6.",
+   "invalid_attempts": 3,
+   "errors": [
+    "tool: give_to and take_from must differ",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.69,
+   "llm_tokens": 3456,
+   "score_before": 78.85420712577341,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 78.85420712577341
+  },
+  {
+   "iteration": 16,
+   "source": "llama",
+   "action": "shift_green(D,give_to=1,take_from=0,5s)",
+   "diagnosis": "Signal D stage 1 needs green; Signal D stage 0 has spare 49.",
+   "invalid_attempts": 0,
+   "errors": [],
+   "llm_latency_s": 1.13,
+   "llm_tokens": 1134,
+   "score_before": 78.85420712577341,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 80.59702931727125,
+   "mean_delay": 80.58702931727126,
+   "worst_origin": 125.86849822777322,
+   "spillback": 0.02,
+   "cycle": 135
+  },
+  {
+   "iteration": 17,
+   "source": "llama",
+   "action": "shift_green(D,give_to=1,take_from=0,4s)",
+   "diagnosis": "Signal D stage 1 needs green; spare from stage 0.",
+   "invalid_attempts": 0,
+   "errors": [],
+   "llm_latency_s": 1.07,
+   "llm_tokens": 1142,
+   "score_before": 78.85420712577341,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 80.50634155117783,
+   "mean_delay": 80.49745266228892,
+   "worst_origin": 126.90010208459405,
+   "spillback": 0.017777777777777778,
+   "cycle": 135
+  },
+  {
+   "iteration": 18,
+   "source": "llama",
+   "action": "shift_green(D,give_to=1,take_from=0,3s)",
+   "diagnosis": "Signal D stage 1 needs green; stage 0 has spare 49.",
+   "invalid_attempts": 1,
+   "errors": [
+    "repeat"
+   ],
+   "llm_latency_s": 2.02,
+   "llm_tokens": 2357,
+   "score_before": 78.85420712577341,
+   "accepted": false,
+   "reason": "no improvement",
+   "score": 79.70379402530648,
+   "mean_delay": 79.69768291419537,
+   "worst_origin": 122.30223830657056,
+   "spillback": 0.012222222222222221,
+   "cycle": 135
+  },
+  {
+   "iteration": 19,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal D stage 1 needs green; spare from stage 0.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.77,
+   "llm_tokens": 3586,
+   "score_before": 78.85420712577341,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 78.85420712577341
+  },
+  {
+   "iteration": 20,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal D stage 1 needs green; stage 0 has spare 49.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.77,
+   "llm_tokens": 3584,
+   "score_before": 78.85420712577341,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 78.85420712577341
+  },
+  {
+   "iteration": 21,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal D stage 1 needs green; stage 0 has spare 49.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.69,
+   "llm_tokens": 3583,
+   "score_before": 78.85420712577341,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 78.85420712577341
+  },
+  {
+   "iteration": 22,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal D stage 1 needs green; take from stage 0 with spare 49.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.76,
+   "llm_tokens": 3555,
+   "score_before": 78.85420712577341,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 78.85420712577341
+  },
+  {
+   "iteration": 23,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal D stage 1 needs green; spare from stage 0.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.65,
+   "llm_tokens": 3505,
+   "score_before": 78.85420712577341,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 78.85420712577341
+  },
+  {
+   "iteration": 24,
+   "source": "llama",
+   "action": "no_action",
+   "diagnosis": "Signal D stage 1 needs green; spare from stage 0.",
+   "invalid_attempts": 3,
+   "errors": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "llm_latency_s": 2.69,
+   "llm_tokens": 3468,
+   "score_before": 78.85420712577341,
+   "accepted": false,
+   "reason": "no valid action",
+   "score": 78.85420712577341
+  }
+ ]
+}
